@@ -126,15 +126,16 @@
       <ul>
         <li><strong>摘要截圖</strong>：一次一張。讀得到名稱、CP、HP 與強化星塵就直接顯示結果，等級 41 以上（強化星塵 11,000 起）與強化過的半級也算得出來。圖裡缺這些資料時會提示錯誤，不會寫進歷史。</li>
         <li><strong>五個 Tab</strong>：底部是「精靈」（圖鑑）、「IV」、「收藏」、「相剋」、「設定」。圖示分別是足跡、函數、星星、盾牌與齒輪。</li>
-        <li><strong>圖鑑</strong>：用編號、中文或英文名搜尋，點牌卡看三圍、屬性、進化、技能，以及各等級 CP、HP。進化後等級 50 的最大 CP、HP 只作參考。圖鑑與招式資料可從 Firebase Storage 的 <code>catalog/v2/catalog.json</code> 更新；離線時用 App 內建備份。</li>
+        <li><strong>圖鑑</strong>：用編號、中文或英文名搜尋，牌卡會標出屬性，點牌卡看三圍、屬性、進化、技能，以及各等級 CP、HP 與各聯盟名次。進化後等級 50 的最大 CP、HP 只作參考。圖鑑與招式資料可從 Firebase Storage 的 <code>catalog/v2/catalog.json</code> 更新；離線時用 App 內建備份。</li>
+        <li><strong>聯盟排名</strong>：精靈分頁切到「聯盟排名」，看小小盃、超級、高級、大師聯盟強勢種類的名次、分數與推薦招式。點一列看詳細頁，長按可帶推薦招式加入「我的隊伍」。排名資料來自 PvPoke.com，可從 Firebase Storage 更新；離線時用 App 內建備份。</li>
         <li><strong>訓練師等級</strong>：可選，在 IV 頁左上角或「設定」分頁調整。用來對齊摘要上的等級範圍，不進入 CP 公式。沒設定時，同一組星塵仍可能對應多個等級。</li>
         <li><strong>結果</strong>：百分比環、攻擊／防禦／體力 IV、等級滑桿與下一步建議。可開啟好夥伴加成，看該等級加成後的 CP、HP。範圍很寬時圓環會顯示「?」。</li>
         <li><strong>強化到指定等級</strong>：在 IV 詳情點一組，挑目標等級（Lv 1–51，有 40／50／51 快捷），看強化後的 CP、HP，以及需要的星塵、糖果與 XL 糖果。跟著結果頁上方的亮晶晶與淨化開關計算。</li>
         <li><strong>PvP</strong>：結果頁列出小小盃、超級、高級、大師聯盟的名次（Rank）與佔 Rank 1 的百分比，進化鏈每一階都算。每個聯盟一行摘要，點一下就地展開；點一組 IV 可看最佳等級、CP、實際攻擊，以及養到該等級需要的星塵、糖果與 XL 糖果。收藏牌卡會標出最佳名次。</li>
         <li><strong>相剋</strong>：對戰時查屬性。「查對手」選 1–2 個屬性或搜尋名字，看該用什麼打、別用什麼，以及隊伍裡該派誰、別派誰；「我的隊伍」每個聯盟存 3 隻，一眼看到每隻的弱點與抗性。屬性都附上圖示，水、冰、龍這類相似屬性也好分辨。</li>
-        <li><strong>設定</strong>：PvP 等級上限（40／50／51）、IV 保底、預設聯盟、改名格式（6 種模板）與訓練師等級。相剋與設定的黃色分段膠囊可以點，也可以左右拖曳切換。</li>
+        <li><strong>設定</strong>：PvP 等級上限（40／50／51）、IV 保底、預設聯盟、改名格式（6 種模板）、訓練師等級，以及聯盟排名的資料來源與授權。相剋與設定的黃色分段膠囊可以點，也可以左右拖曳切換。</li>
         <li><strong>本機資料</strong>：歷史只存辨識結果與相簿識別碼，<strong>不存截圖檔</strong>。收藏只存你點下的那一組 IV。對戰隊伍只存種類與招式選擇。</li>
-        <li><strong>廣告</strong>：IV 頁在「幫精靈評價」下方可能出現原生廣告，結果頁底部可能有橫幅，相剋分頁最下方可能有一張原生廣告。圖鑑與收藏第一層、設定沒有廣告。第一次會問相簿權限；廣告可能再問追蹤許可（ATT），拒絕後改為非個人化。細節見<a href="privacy.html">隱私權</a>。</li>
+        <li><strong>廣告</strong>：IV 頁在「幫精靈評價」下方可能出現原生廣告，結果頁底部可能有橫幅，相剋分頁最下方可能有一張原生廣告，精靈分頁的圖鑑與聯盟排名列表上方附近各可能有一張原生廣告（搜尋時不顯示）。圖鑑詳細頁、收藏第一層、設定沒有廣告。第一次會問相簿權限；廣告可能再問追蹤許可（ATT），拒絕後改為非個人化。細節見<a href="privacy.html">隱私權</a>。</li>
       </ul>
 
       <h2>操作手冊</h2>
@@ -153,7 +154,7 @@
       </nav>
 
       <h3 id="zh-dex">1. 圖鑑</h3>
-      <p>點底部「精靈」。搜尋框可填編號、中文或英文名。點一列進入詳細頁，可看三圍、屬性與相剋、進化鏈、技能，並用滑桿看各等級的 CP、HP 範圍。進化後等級 50 的最大 CP、HP 標在進化區，只供對照。圖鑑頁不計算 IV，也沒有廣告。</p>
+      <p>點底部「精靈」。搜尋框可填編號、中文或英文名，牌卡會標出屬性。點一列進入詳細頁，可看三圍、屬性與相剋、進化鏈、技能、各聯盟名次，並用滑桿看各等級的 CP、HP 範圍。進化後等級 50 的最大 CP、HP 標在進化區，只供對照。搜尋框下方可切到「聯盟排名」：選聯盟後看強勢種類的名次、分數與推薦招式，點一列看詳細頁，長按可加入「我的隊伍」；詳細頁的名次點一下也會跳回排名。圖鑑頁不計算 IV；圖鑑與聯盟排名列表各可能有一張原生廣告。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
           <img src="store/asc-zh-pokedex.jpg" width="402" height="874" alt="用編號或名字找：精靈圖鑑列表">
@@ -247,7 +248,7 @@
       </div>
 
       <h3 id="zh-settings">7. 設定</h3>
-      <p>點底部「設定」。等級上限決定排名時最多養到幾級：40 不用 XL 糖果，50 用 XL 糖果，51 是正港好夥伴再加 1 級。IV 保底排除不可能出現的組合，例如團體戰、孵蛋、研究的 IV 至少是 10。預設聯盟決定結果頁與收藏先顯示哪一個聯盟。這些設定會同時套用到結果頁與收藏。改名格式有 6 種模板（種類、三項 IV、IV%、等級、招式屬性或 PvP 名次的組合），上方有兩個預覽；遊戲暱稱最多 12 字、長度不超過 24（中文與圈號算 3、英數字算 1），太長時會先縮短種類名稱。</p>
+      <p>點底部「設定」。等級上限決定排名時最多養到幾級：40 不用 XL 糖果，50 用 XL 糖果，51 是正港好夥伴再加 1 級。IV 保底排除不可能出現的組合，例如團體戰、孵蛋、研究的 IV 至少是 10。預設聯盟決定結果頁與收藏先顯示哪一個聯盟。這些設定會同時套用到結果頁與收藏，預設聯盟也是聯盟排名一開始顯示的聯盟。「資料來源」列出聯盟排名的出處（PvPoke.com）與 MIT 授權全文。改名格式有 6 種模板（種類、三項 IV、IV%、等級、招式屬性或 PvP 名次的組合），上方有兩個預覽；遊戲暱稱最多 12 字、長度不超過 24（中文與圈號算 3、英數字算 1），太長時會先縮短種類名稱。</p>
       <figure class="manual-shot">
         <img src="manual/manual-settings-zh.png" width="402" height="874" alt="設定分頁">
         <figcaption>設定分頁：等級上限、IV 保底、預設聯盟、改名格式模板。</figcaption>
@@ -268,15 +269,16 @@
       <ul>
         <li><strong>One screenshot</strong>: If the name, CP, HP, and power-up stardust are readable, the result opens immediately, including level 41 and up (11,000 stardust and more) and powered-up half levels. A missing value shows an error and is not saved to history.</li>
         <li><strong>Five tabs</strong>: Dex, IV, Saved, Matchups, and Settings. The icons are a paw, a function, a star, a shield, and a gear.</li>
-        <li><strong>Dex</strong>: Search by number or name, then open a page for base stats, type, evolution, moves, and CP/HP by level. Level-50 max CP and HP after evolution are reference figures. Dex and move data can refresh from Firebase Storage (<code>catalog/v2/catalog.json</code>) and uses the copy bundled in the app when offline.</li>
+        <li><strong>Dex</strong>: Search by number or name; each card shows its types. Open a page for base stats, type, evolution, moves, CP/HP by level, and its rank in each league. Level-50 max CP and HP after evolution are reference figures. Dex and move data can refresh from Firebase Storage (<code>catalog/v2/catalog.json</code>) and uses the copy bundled in the app when offline.</li>
+        <li><strong>League Rankings</strong>: Switch the Dex tab to League Rankings to see rank, score, and recommended moves for the top species in Little Cup, Great, Ultra, and Master League. Tap a row for its detail page, or long-press to add it to My Team with its recommended moves. Rankings come from PvPoke.com, can refresh from Firebase Storage, and use the bundled copy when offline.</li>
         <li><strong>Trainer level</strong>: Optional, set on the IV tab or in Settings. It lines up the level range on the summary and is not part of the CP formula. With it unset, one stardust cost can still match more than one level.</li>
         <li><strong>Results</strong>: A percent ring, attack / defense / HP IVs, a level slider, and a next step. Buddy boost shows that level’s boosted CP and HP. A wide range shows “?” in the ring.</li>
         <li><strong>Power up to any level</strong>: Tap an IV set in the details table and pick a target level (Lv 1–51, with 40 / 50 / 51 shortcuts) to see the resulting CP and HP and the Stardust, Candy, and XL Candy needed. It follows the Lucky and Purified switches at the top of the result.</li>
         <li><strong>PvP</strong>: Results list the rank and percent of rank 1 in Little Cup, Great, Ultra, and Master League for every evolution stage. Each league is one summary row you tap to expand in place; tap an IV set to see its best level, CP, attack, and the Stardust, Candy, and XL Candy needed to get there. Saved cards show the best rank.</li>
         <li><strong>Matchups</strong>: Check types during a battle. In Opponent, pick one or two types or search a name to see what hits it hard, what to avoid, and which team member to send in or keep out. In My Team, save three members per league and see each one’s weaknesses and resistances at a glance. Every type has an icon, so similar types such as Water, Ice, and Dragon are easy to tell apart.</li>
-        <li><strong>Settings</strong>: PvP level cap (40 / 50 / 51), IV floor, default league, nickname format (6 templates), and trainer level. The yellow segmented controls in Matchups and Settings switch with a tap or a sideways drag.</li>
+        <li><strong>Settings</strong>: PvP level cap (40 / 50 / 51), IV floor, default league, nickname format (6 templates), trainer level, and the data source and license for league rankings. The yellow segmented controls in Matchups and Settings switch with a tap or a sideways drag.</li>
         <li><strong>On this device</strong>: History stores the reading and a photo identifier, <strong>not the image file</strong>. Saved stores only the IV set you starred. Battle teams store only the species and move choices.</li>
-        <li><strong>Ads</strong>: The IV tab may show a native ad under Appraise, and the results screen may show a banner, and the bottom of the Matchups tab may show one native ad. The Dex list, Dex detail, Saved list, and Settings do not. The app asks for photo access, and ads may ask for tracking permission (ATT); declining uses non-personalized ads. Details are on the <a href="privacy.html">Privacy</a> page.</li>
+        <li><strong>Ads</strong>: The IV tab may show a native ad under Appraise, and the results screen may show a banner, the bottom of the Matchups tab may show one native ad, and the Dex and League Rankings lists may each show one native ad near the top (not while searching). The Dex detail page, Saved list, and Settings do not. The app asks for photo access, and ads may ask for tracking permission (ATT); declining uses non-personalized ads. Details are on the <a href="privacy.html">Privacy</a> page.</li>
       </ul>
 
       <h2>User guide</h2>
@@ -295,7 +297,7 @@
       </nav>
 
       <h3 id="en-dex">1. Dex</h3>
-      <p>Open the Dex tab. Search by number or by either language’s name, then tap a row. The detail page shows base stats, type, the evolution line, moves, and a slider for CP and HP at each level. Level-50 max CP and HP after evolution are listed there as a reference. This tab does not calculate IVs and has no ad.</p>
+      <p>Open the Dex tab. Search by number or by either language’s name; each card shows its types. Tap a row: the detail page shows base stats, type, the evolution line, moves, its rank in each league, and a slider for CP and HP at each level. Level-50 max CP and HP after evolution are listed there as a reference. Below the search field you can switch to League Rankings: pick a league to see the top species with rank, score, and recommended moves, tap a row for its detail page, or long-press to add it to My Team; tapping a rank on the detail page jumps back to the list. This tab does not calculate IVs; the Dex and League Rankings lists may each show one native ad.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
           <img src="store/asc-en-pokedex.jpg" width="402" height="874" alt="Find an entry by number or name">
@@ -389,7 +391,7 @@
       </div>
 
       <h3 id="en-settings">7. Settings</h3>
-      <p>Open the Settings tab. The level cap is how far a set is powered up when ranking: 40 uses no XL Candy, 50 uses XL Candy, and 51 adds the Best Buddy level. The IV floor leaves out sets that cannot occur, such as raid, egg, and research Pokémon, which have at least 10 in each IV. The default league is the one results and Saved show first. These settings apply to both results and Saved. The nickname format has 6 templates (combinations of species, three IVs, IV%, level, move types, or PvP rank) with two previews. A nickname is at most 12 characters and 24 in length (CJK characters and circled numbers count 3, letters and digits count 1); the species name is shortened first when it runs long.</p>
+      <p>Open the Settings tab. The level cap is how far a set is powered up when ranking: 40 uses no XL Candy, 50 uses XL Candy, and 51 adds the Best Buddy level. The IV floor leaves out sets that cannot occur, such as raid, egg, and research Pokémon, which have at least 10 in each IV. The default league is the one results and Saved show first. These settings apply to both results and Saved, and the default league is also the one League Rankings opens on. Data Sources lists where the league rankings come from (PvPoke.com) with the full MIT license. The nickname format has 6 templates (combinations of species, three IVs, IV%, level, move types, or PvP rank) with two previews. A nickname is at most 12 characters and 24 in length (CJK characters and circled numbers count 3, letters and digits count 1); the species name is shortened first when it runs long.</p>
       <figure class="manual-shot">
         <img src="manual/manual-settings-en.png" width="402" height="874" alt="Settings tab">
         <figcaption>Settings: level cap, IV floor, default league, and nickname templates.</figcaption>
