@@ -131,6 +131,7 @@
         <li><strong>訓練師等級</strong>：可選，在 IV 頁左上角、主頁或設定調整。用來對齊摘要上的等級範圍，不進入 CP 公式。沒設定時，同一組星塵仍可能對應多個等級。</li>
         <li><strong>結果</strong>：百分比環、攻擊／防禦／體力 IV、等級滑桿與下一步建議。可開啟好夥伴加成，看該等級加成後的 CP、HP。範圍很寬時圓環會顯示「?」。</li>
         <li><strong>強化到指定等級</strong>：在 IV 詳情點一組，挑目標等級（Lv 1–51，有 40／50／51 快捷），看強化後的 CP、HP，以及需要的星塵、糖果與 XL 糖果。跟著結果頁上方的亮晶晶與淨化開關計算。</li>
+        <li><strong>超級進化</strong>（1.8.2 起）：可以超級進化的種類，結果頁會列出超級進化後的 CP、HP、屬性、弱點、抗性與需要的超級能量；圖鑑詳細頁也列出各個超級進化型態。</li>
         <li><strong>PvP</strong>：結果頁列出小小盃、超級、高級、大師聯盟的名次（Rank）與佔 Rank 1 的百分比，進化鏈每一階都算。每個聯盟一行摘要，點一下就地展開；點一組 IV 可看最佳等級、CP、實際攻擊，以及養到該等級需要的星塵、糖果與 XL 糖果。收藏牌卡會標出最佳名次。</li>
         <li><strong>相剋</strong>：對戰時查屬性。「查對手」選 1–2 個屬性或搜尋名字，看該用什麼打、別用什麼，以及隊伍裡該派誰、別派誰；「我的隊伍」每個聯盟存 3 隻，一眼看到每隻的弱點與抗性。屬性都附上圖示，水、冰、龍這類相似屬性也好分辨。</li>
         <li><strong>設定</strong>：點主頁右上角的齒輪。PvP 等級上限（40／50／51）、IV 保底、預設聯盟、改名格式（6 種模板）、訓練師等級，以及聯盟排名的資料來源與授權。黃色分段膠囊可以點，也可以左右拖曳切換。</li>
@@ -155,7 +156,7 @@
       </nav>
 
       <h3 id="zh-dex">1. 圖鑑</h3>
-      <p>點底部「精靈」。搜尋框可填編號、中文或英文名，牌卡會標出屬性。點一列進入詳細頁，可看三圍、屬性與相剋、進化鏈、技能、各聯盟名次，並用滑桿看各等級的 CP、HP 範圍。進化後等級 50 的最大 CP、HP 標在進化區，只供對照。搜尋框下方可切到「聯盟排名」：選聯盟後看強勢種類的名次、分數與推薦招式，點一列看詳細頁，長按可加入「我的隊伍」；詳細頁的名次點一下也會跳回排名。圖鑑頁不計算 IV；圖鑑與聯盟排名列表各可能有一張原生廣告。</p>
+      <p>點底部「精靈」。搜尋框可填編號、中文或英文名，牌卡會標出屬性。點一列進入詳細頁，可看三圍、屬性與相剋、進化鏈、技能、各聯盟名次，並用滑桿看各等級的 CP、HP 範圍。進化後等級 50 的最大 CP、HP 標在進化區，只供對照。可以超級進化的種類另有「超級進化」一節（1.8.2 起），列出能量、屬性、三圍與等級 50 的最大 CP；搜尋「超級」「原始」或「mega」會列出這些種類，也可以接名稱，例如「超級噴火龍」。搜尋框下方可切到「聯盟排名」：選聯盟後看強勢種類的名次、分數與推薦招式，點一列看詳細頁，長按可加入「我的隊伍」；詳細頁的名次點一下也會跳回排名。圖鑑頁不計算 IV；圖鑑與聯盟排名列表各可能有一張原生廣告。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
           <img src="store/asc-zh-pokedex.jpg" width="402" height="874" alt="用編號或名字找：精靈圖鑑列表">
@@ -190,6 +191,7 @@
         </figure>
       </div>
       <p><strong>算不出 IV 時</strong>（1.8.1 起）：畫面會改成說明頁，列出截圖讀到的數字，用黃底紅字標出最可能讀錯的一項與可能的正確值，例如 CP 6410 旁寫「可能被擋住或讀錯，可能是 641」（CP 被精靈或泡泡擋住時常見）。只讀不到 CP 或 HP 時，標題寫「讀不到 CP」，並列出其他數字推得出的範圍。找不到可疑的數字時，會列出常見原因：數字被擋住、不是摘要畫面、這隻是最佳夥伴（CP 會多算一級）、正在超級進化、名稱或形態不對。點「修正後重算」會進手動輸入，帶入讀到的值並停在可疑的欄位；點「重選截圖」換一張。手動輸入算不出時，可疑欄位下方也會用紅字提示要核對的數字。</p>
+      <p><strong>截圖是超級進化狀態時</strong>（1.8.2 起）：超級進化期間 CP 會改變，摘要畫面也不顯示強化星塵，所以算不出 IV。App 會改用說明頁告訴你「這看起來是超級進化狀態」，等變回原本的樣子再截圖一次就能算。也可以點「手動輸入」，種類會先選好超級進化的型態，並帶入讀到的 CP 與 HP。蓋歐卡與固拉多會寫「原始回歸」。</p>
       <p>黃色按鈕下方可能有一則原生廣告，再往下是計算歷史。問號會說明：歷史留 90 天、沒有筆數上限、左滑可刪一筆；收藏不會過期。</p>
 
       <h3 id="zh-trainer">3. 訓練師等級</h3>
@@ -200,8 +202,9 @@
       </figure>
 
       <h3 id="zh-results">4. 結果與收藏</h3>
-      <p>結果頁有百分比環、攻擊／防禦／體力 IV、等級滑桿與建議。範圍超過約 20 個百分點時，圓環顯示「?」。只用摘要截圖、組合超過 8 組時，「N個IV組合」旁有「?」，點開說明改掃評價畫面（看得到攻擊、防禦、HP 三條素質）可以縮小範圍；評價截圖通常只剩一組。打開「好夥伴加成」後，該等級的 CP、HP 會標出加成後的數字。右上角星號把<strong>目前這一組</strong>存進收藏。左上角關閉回到 IV 頁。截圖上辨識到的招式會列在「招式」區（手動輸入時不顯示）。結果頁底部可能有橫幅廣告。往下捲是 PvP 區塊，見下一節。</p>
+      <p>結果頁有百分比環、攻擊／防禦／體力 IV、等級滑桿與建議。範圍超過約 20 個百分點時，圓環顯示「?」。只用摘要截圖、組合超過 8 組時，「N個IV組合」旁有「?」，點開說明改掃評價畫面（看得到攻擊、防禦、HP 三條素質）可以縮小範圍；評價截圖通常只剩一組。打開「好夥伴加成」後，該等級的 CP、HP 會標出加成後的數字。右上角星號把<strong>目前這一組</strong>存進收藏。左上角關閉回到 IV 頁。截圖上辨識到的招式會列在「招式」區（手動輸入時不顯示）。結果頁底部可能有橫幅廣告。往下捲是進化、超級進化與 PvP 區塊，PvP 見下一節。</p>
       <p>在 IV 詳情表格點一組，表格下方會出現「強化到指定等級」：用 −／＋ 或 Lv 40、50、51 快捷挑目標等級，看強化後的 CP、HP 與星塵、糖果、XL 糖果。50 級以上靠正港好夥伴加成，不花資源。亮晶晶（星塵減半）與暗影的「淨化後」開關在好夥伴加成下方，這張卡與 PvP 都跟著算。摘要有亮晶晶標記時自動用減半星塵推算，開關會自動打開；手動輸入也有開關。IV 組合表下方是改名字串卡：依設定的改名格式產生一個名稱，按「複製」回遊戲改名時貼上；IV 還有多組時，IV% 用最低值。</p>
+      <p><strong>超級進化</strong>（1.8.2 起）：這隻或牠的進化可以超級進化時，進化下方會多一個「超級進化」區塊。用同一組 IV 列出目前等級與 Lv 40、50、51 超級進化後的 CP、HP，以及比原本多多少 CP、屬性變化、弱點、抗性與需要的超級能量（首次與之後）。例如勾魂眼 CP 802，超級進化後約 CP 1059–1075。噴火龍這類有 X、Y 兩種型態的可以切換；暗影要先打開「淨化後」。數值不含超級進化等級的額外加成。</p>
       <p>底部「收藏」可搜尋名稱、編號或 CP。牌卡會標出這組 IV 在預設聯盟的最佳名次，例如「GL #1 · 100.0% · 哈克龍」。點牌卡會先顯示「載入中…」，再開結果，而且只呈現當初收藏的那一組 IV；淨化、亮晶晶開關與強化成本跟著收藏的標記。收藏時會記下暗影、淨化、亮晶晶標記，以及截圖上辨識到的招式；牌卡在名字旁標出標記，下方列出招式，舊收藏顯示「標記未設定」。長按牌卡可「編輯標記與招式」或加入對戰隊伍（會帶上招式），左滑可刪除；搜尋框下方的問號會說明這些操作。右上角兩顆黃色按鈕可排序（收藏時間、IV%、PvP 名次、圖鑑編號、CP）與篩選（暗影、淨化、亮晶晶、標記未設定、有招式、沒有招式），選擇會記住；篩選中會在搜尋框下方顯示篩選條件與筆數，可一鍵清除。第一張收藏後可能有一則原生廣告，搜尋或篩選時不顯示。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
@@ -288,6 +291,7 @@
         <li><strong>Trainer level</strong>: Optional, set on the IV tab, in Home, or in Settings. It lines up the level range on the summary and is not part of the CP formula. With it unset, one stardust cost can still match more than one level.</li>
         <li><strong>Results</strong>: A percent ring, attack / defense / HP IVs, a level slider, and a next step. Buddy boost shows that level’s boosted CP and HP. A wide range shows “?” in the ring.</li>
         <li><strong>Power up to any level</strong>: Tap an IV set in the details table and pick a target level (Lv 1–51, with 40 / 50 / 51 shortcuts) to see the resulting CP and HP and the Stardust, Candy, and XL Candy needed. It follows the Lucky and Purified switches at the top of the result.</li>
+        <li><strong>Mega Evolution</strong> (from 1.8.2): For Pokémon that can Mega Evolve, results show the CP, HP, types, weaknesses, resistances, and Mega Energy after Mega Evolving. Dex pages list every Mega form too.</li>
         <li><strong>PvP</strong>: Results list the rank and percent of rank 1 in Little Cup, Great, Ultra, and Master League for every evolution stage. Each league is one summary row you tap to expand in place; tap an IV set to see its best level, CP, attack, and the Stardust, Candy, and XL Candy needed to get there. Saved cards show the best rank.</li>
         <li><strong>Matchups</strong>: Check types during a battle. In Opponent, pick one or two types or search a name to see what hits it hard, what to avoid, and which team member to send in or keep out. In My Team, save three members per league and see each one’s weaknesses and resistances at a glance. Every type has an icon, so similar types such as Water, Ice, and Dragon are easy to tell apart.</li>
         <li><strong>Settings</strong>: Tap the gear at the top right of Home. PvP level cap (40 / 50 / 51), IV floor, default league, nickname format (6 templates), trainer level, and the data source and license for league rankings. The yellow segmented controls switch with a tap or a sideways drag.</li>
@@ -312,7 +316,7 @@
       </nav>
 
       <h3 id="en-dex">1. Dex</h3>
-      <p>Open the Dex tab. Search by number or by either language’s name; each card shows its types. Tap a row: the detail page shows base stats, type, the evolution line, moves, its rank in each league, and a slider for CP and HP at each level. Level-50 max CP and HP after evolution are listed there as a reference. Below the search field you can switch to League Rankings: pick a league to see the top species with rank, score, and recommended moves, tap a row for its detail page, or long-press to add it to My Team; tapping a rank on the detail page jumps back to the list. This tab does not calculate IVs; the Dex and League Rankings lists may each show one native ad.</p>
+      <p>Open the Dex tab. Search by number or by either language’s name; each card shows its types. Tap a row: the detail page shows base stats, type, the evolution line, moves, its rank in each league, and a slider for CP and HP at each level. Level-50 max CP and HP after evolution are listed there as a reference. Pokémon that can Mega Evolve also have a Mega Evolution section (from 1.8.2) with the energy, types, base stats, and level-50 max CP; search “mega” or “primal” to list them, or add a name, such as “mega charizard”. Below the search field you can switch to League Rankings: pick a league to see the top species with rank, score, and recommended moves, tap a row for its detail page, or long-press to add it to My Team; tapping a rank on the detail page jumps back to the list. This tab does not calculate IVs; the Dex and League Rankings lists may each show one native ad.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
           <img src="store/asc-en-pokedex.jpg" width="402" height="874" alt="Find an entry by number or name">
@@ -347,6 +351,7 @@
         </figure>
       </div>
       <p><strong>When no IVs fit</strong> (from 1.8.1): a help page lists the numbers read from the screenshot and marks the most likely misread one, with the likely value in red, such as CP 6410 marked “May be blocked or misread. Possibly 641” (common when a Pokémon or a speech bubble covers the CP). If only CP or only HP could not be read, the title says “Couldn't read the CP” and the range the other numbers allow is shown. If nothing looks wrong, it lists common causes: a covered number, not a summary screen, your current best buddy (CP counts one level higher), a Mega Evolution in progress, or the wrong name or form. Tap “Fix and Recalculate” to open manual entry with the values filled in and the suspect field focused, or “Choose Another Screenshot”. Manual entry also flags the field to double-check in red when no IVs fit.</p>
+      <p><strong>When the screenshot shows a Mega Evolved Pokémon</strong> (from 1.8.2): CP changes during Mega Evolution and the summary does not show the power-up Stardust, so IVs cannot be calculated. A help page tells you so; take a new screenshot after the Pokémon returns to its usual form. You can also tap “Manual Entry”, which opens with the Mega form selected and the CP and HP filled in. Kyogre and Groudon say “Primal Reversion” instead.</p>
       <p>A native ad may sit under Appraise, with history below it. The help button explains that history is kept for 90 days, with no count limit, and that a swipe deletes one row. Saved items do not expire.</p>
 
       <h3 id="en-trainer">3. Trainer level</h3>
@@ -357,8 +362,9 @@
       </figure>
 
       <h3 id="en-results">4. Results and Saved</h3>
-      <p>Results show the percent ring, attack, defense, and HP IVs, a level slider, and a suggestion. A spread of about 20 points or more shows “?” in the ring. With a summary screenshot only and more than 8 combinations, a “?” next to “N IV combinations” explains that scanning the appraisal screen (with the Attack, Defense, and HP bars) narrows them down; an appraisal screenshot usually leaves one set. Buddy boost marks that level’s boosted CP and HP. The star at the top right saves <strong>the set you are viewing</strong>. Close returns to the IV tab. Moves recognized in the screenshot are listed under “Moves” (not shown for manual entry). A banner may sit at the bottom. Scroll down for the PvP section, covered next.</p>
+      <p>Results show the percent ring, attack, defense, and HP IVs, a level slider, and a suggestion. A spread of about 20 points or more shows “?” in the ring. With a summary screenshot only and more than 8 combinations, a “?” next to “N IV combinations” explains that scanning the appraisal screen (with the Attack, Defense, and HP bars) narrows them down; an appraisal screenshot usually leaves one set. Buddy boost marks that level’s boosted CP and HP. The star at the top right saves <strong>the set you are viewing</strong>. Close returns to the IV tab. Moves recognized in the screenshot are listed under “Moves” (not shown for manual entry). A banner may sit at the bottom. Scroll down for evolutions, Mega Evolution, and PvP, which is covered next.</p>
       <p>Tap a set in the IV details table and “Power up to any level” appears under the table. Use − / + or the Lv 40, 50, and 51 shortcuts to pick a target level and see the resulting CP and HP and the Stardust, Candy, and XL Candy cost. Levels above 50 come from the Best Buddy boost and cost nothing. Lucky (half Stardust) and the purified switch for shadow Pokémon sit under Buddy boost, and both this card and PvP follow them. When the summary shows the Lucky label, the app calculates with the halved Stardust and turns the switch on for you; manual entry has the same switch. Below the IV table, the nickname card builds one name from the format chosen in Settings; tap Copy and paste it when renaming in the game. While several IV sets remain, IV% uses the lowest.</p>
+      <p><strong>Mega Evolution</strong> (from 1.8.2): When this Pokémon or one of its evolutions can Mega Evolve, a Mega Evolution section appears below the evolutions. With the same IVs, it shows the CP and HP after Mega Evolving at the current level and at Lv 40, 50, and 51, how much CP it adds, the type change, weaknesses, resistances, and the Mega Energy needed (first time and later). For example, a CP 802 Sableye becomes about CP 1059–1075. Switch between X and Y for Pokémon such as Charizard. For shadow Pokémon, turn on the purified switch first. Extra boosts from Mega Levels are not included.</p>
       <p>The Saved tab searches by name, number, or CP. Each card shows the set’s best rank in the default league, such as “GL #1 · 100.0% · Dragonair”. Tapping a card shows a loading state, then the result for only the IV set that was saved; the Purified and Lucky switches and the power-up cost follow its tags. Saving records the Shadow, Purified, and Lucky tags and any moves read from the screenshot; the card shows the tags next to the name and the moves below, and older entries show “Tags not set”. Long-press a card to edit its tags and moves or add it to a battle team (its moves come along), and swipe left to delete; the help button under the search field explains these. The two yellow buttons at the top right sort (date saved, IV%, PvP rank, Dex number, CP) and filter (Shadow, Purified, Lucky, Tags not set, Has Moves, No Moves), and your choices are remembered; while filtering, a row under the search field shows the filter and count with a clear button. One native ad may appear after the first entry, but not while searching or filtering.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
