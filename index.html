@@ -125,7 +125,7 @@
       <h2>產品介紹</h2>
       <ul>
         <li><strong>摘要截圖</strong>：一次一張。讀得到名稱、CP、HP 與強化星塵就直接顯示結果，等級 41 以上（強化星塵 11,000 起）與強化過的半級也算得出來。圖裡缺這些資料時會提示錯誤，不會寫進歷史。</li>
-        <li><strong>五個 Tab</strong>：底部是「主頁」、「精靈」（圖鑑）、「IV」、「收藏」、「相剋」，圖示分別是房子、足跡、函數、星星與盾牌。打開 App 先到「IV」。「主頁」放常用功能的捷徑、去除廣告與關於，右上角的齒輪是「設定」。</li>
+        <li><strong>五個 Tab</strong>：底部是「主頁」、「精靈」（圖鑑）、「IV」、「收藏」、「對戰」，圖示分別是房子、足跡、函數、星星與盾牌。打開 App 先到「IV」。「主頁」放常用功能的捷徑、去除廣告與關於，右上角的齒輪是「設定」。</li>
         <li><strong>圖鑑</strong>：用編號、中文或英文名搜尋，牌卡會標出屬性，點牌卡看三圍、屬性、進化、技能，以及各等級 CP、HP 與各聯盟名次。進化後等級 50 的最大 CP、HP 只作參考。圖鑑與招式資料可從 Firebase Storage 的 <code>catalog/v2/catalog.json</code> 更新；離線時用 App 內建備份。</li>
         <li><strong>聯盟排名</strong>：精靈分頁切到「聯盟排名」，看小小盃、超級、高級、大師聯盟強勢種類的名次、分數與推薦招式。點一列看詳細頁，長按可帶推薦招式加入「我的隊伍」。排名資料來自 PvPoke.com，可從 Firebase Storage 更新；離線時用 App 內建備份。</li>
         <li><strong>訓練師等級</strong>：可選，在 IV 頁左上角、主頁或設定調整。用來對齊摘要上的等級範圍，不進入 CP 公式。沒設定時，同一組星塵仍可能對應多個等級。</li>
@@ -133,15 +133,15 @@
         <li><strong>強化到指定等級</strong>：在 IV 詳情點一組，挑目標等級（Lv 1–51，有 40／50／51 快捷），看強化後的 CP、HP，以及需要的星塵、糖果與 XL 糖果。跟著結果頁上方的亮晶晶與淨化開關計算。</li>
         <li><strong>超級進化</strong>（1.8.2 起）：可以超級進化的種類，結果頁會列出超級進化後的 CP、HP、屬性、弱點、抗性與需要的超級能量；圖鑑詳細頁也列出各個超級進化型態。</li>
         <li><strong>PvP</strong>：結果頁列出小小盃、超級、高級、大師聯盟的名次（Rank）與佔 Rank 1 的百分比，進化鏈每一階都算。每個聯盟一行摘要，點一下就地展開；點一組 IV 可看最佳等級、CP、實際攻擊，以及養到該等級需要的星塵、糖果與 XL 糖果。收藏牌卡會標出最佳名次。</li>
-        <li><strong>相剋</strong>：對戰時查屬性。「查對手」選 1–2 個屬性或搜尋名字，看該用什麼打、別用什麼，以及隊伍裡該派誰、別派誰；「我的隊伍」每個聯盟存 3 隻，一眼看到每隻的弱點與抗性。屬性都附上圖示，水、冰、龍這類相似屬性也好分辨。</li>
+        <li><strong>對戰</strong>（1.9.0 前叫「相剋」）：對戰前的準備，分成三段。「查對手」選 1–2 個屬性或搜尋名字，看該用什麼打、別用什麼，以及隊伍裡該派誰、別派誰；「我的隊伍」每個聯盟存 3 隻，一眼看到每隻的弱點與抗性。屬性都附上圖示，水、冰、龍這類相似屬性也好分辨。「模擬」（1.9.0 起）挑一隻我方和一隻對手，直接看誰贏、贏多少，也能把整個隊伍對上三隻對手排成一張表；全部在手機上計算，不需要網路。</li>
         <li><strong>設定</strong>：點主頁右上角的齒輪。PvP 等級上限（40／50／51）、IV 保底、預設聯盟、改名格式（6 種模板）、訓練師等級，以及聯盟排名的資料來源與授權。黃色分段膠囊可以點，也可以左右拖曳切換。</li>
         <li><strong>本機資料</strong>：歷史只存辨識結果與相簿識別碼，<strong>不存截圖檔</strong>。收藏只存你點下的那一組 IV，以及你設定的暗影、淨化、亮晶晶標記與招式。對戰隊伍只存種類與招式選擇。</li>
-        <li><strong>廣告</strong>：IV 頁在「幫精靈評價」下方可能出現原生廣告，結果頁底部可能有橫幅，相剋分頁的屬性格或第一張隊伍卡下方可能有一張原生廣告，精靈分頁的圖鑑與聯盟排名列表上方附近各可能有一張原生廣告（搜尋時不顯示），收藏分頁第一張收藏後可能有一張原生廣告（搜尋或篩選時不顯示），主頁「功能」下方可能有一張原生廣告。設定、圖鑑詳細頁，以及從收藏打開的頁面沒有廣告。第一次會問相簿權限；廣告可能再問追蹤許可（ATT），拒絕後改為非個人化。細節見<a href="privacy.html">隱私權</a>。</li>
+        <li><strong>廣告</strong>：IV 頁在「幫精靈評價」下方可能出現原生廣告，結果頁底部可能有橫幅，對戰分頁的屬性格、第一張隊伍卡或模擬結果下方可能有一張原生廣告，精靈分頁的圖鑑與聯盟排名列表上方附近各可能有一張原生廣告（搜尋時不顯示），收藏分頁第一張收藏後可能有一張原生廣告（搜尋或篩選時不顯示），主頁「功能」下方可能有一張原生廣告。設定、圖鑑詳細頁，以及從收藏打開的頁面沒有廣告。第一次會問相簿權限；廣告可能再問追蹤許可（ATT），拒絕後改為非個人化。細節見<a href="privacy.html">隱私權</a>。</li>
         <li><strong>去除廣告</strong>：在主頁一次購買，永久移除 App 內所有廣告，不需要註冊帳號。換手機或重裝後，用同一個 Apple 帳號按「恢復購買」即可找回。</li>
       </ul>
 
       <h2>操作手冊</h2>
-      <p>下面的圖鑑、IV、結果與收藏是不含遊戲內畫面的介面示意。選圖權限、訓練師等級、PvP、相剋、主頁與設定是模擬器畫面。實機字級可能略有不同。</p>
+      <p>下面的圖鑑、IV、結果與收藏是不含遊戲內畫面的介面示意。選圖權限、訓練師等級、PvP、對戰、主頁與設定是模擬器畫面。實機字級可能略有不同。</p>
       <nav class="toc" aria-label="手冊目次">
         <ol>
           <li><a href="#zh-dex">圖鑑</a></li>
@@ -149,7 +149,7 @@
           <li><a href="#zh-trainer">訓練師等級</a></li>
           <li><a href="#zh-results">結果與收藏</a></li>
           <li><a href="#zh-pvp">PvP 名次與改名</a></li>
-          <li><a href="#zh-matchup">相剋</a></li>
+          <li><a href="#zh-matchup">對戰</a></li>
           <li><a href="#zh-settings">主頁與設定</a></li>
           <li><a href="#zh-history">歷史與相簿排除</a></li>
         </ol>
@@ -243,21 +243,23 @@
         <figcaption>收藏：牌卡標出最佳名次。</figcaption>
       </figure>
 
-      <h3 id="zh-matchup">6. 相剋</h3>
-      <p>點底部「相剋」。「查對手」選對手的 1–2 個屬性，或在上方搜尋名字（也可打英文名或編號），下方會列出該用什麼屬性打（倍率越高越好）、別用哪些屬性。「我的隊伍」每個聯盟存一組 3 隻（會記住上次選的聯盟），卡片列出每隻的弱點、抗性與招式屬性；可在收藏長按（收藏有招式時一併帶入）、或結果頁 PvP 區塊加入。查對手時，隊伍卡會告訴你該派哪隻（用這隻打）、別派哪隻（別用），並標出被剋或招式被抵抗；會看隊員設定的招式，沒設招式就用隊員自身屬性。隊伍裡沒有能剋對手的隊員時，仍會推薦可以出戰的隊員並說明原因（抵抗對手招式、沒有屬性優勢，或全隊被剋時的相對最好），並建議可以帶哪些屬性的招式；沒有該避開的隊員時不顯示「別用」。沒設招式的隊員會以橘色標示，點卡片的「招　未設定」、編輯清單的那一列，或查對手的提示，就能直接設定招式。招式頁全圖鑑都能從招式清單挑；舊隊伍只選了招式屬性的隊員會保留原本的屬性，並提示改選招式。</p>
+      <h3 id="zh-matchup">6. 對戰</h3>
+      <p>點底部「對戰」（1.9.0 前叫「相剋」，下面兩張圖是改名前拍的）。上方分成「查對手」、「我的隊伍」、「模擬」三段。「查對手」選對手的 1–2 個屬性，或在上方搜尋名字（也可打英文名或編號），下方會列出該用什麼屬性打（倍率越高越好）、別用哪些屬性。「我的隊伍」每個聯盟存一組 3 隻（會記住上次選的聯盟），卡片列出每隻的弱點、抗性與招式屬性；可在收藏長按（收藏有招式時一併帶入）、或結果頁 PvP 區塊加入。查對手時，隊伍卡會告訴你該派哪隻（用這隻打）、別派哪隻（別用），並標出被剋或招式被抵抗；會看隊員設定的招式，沒設招式就用隊員自身屬性。隊伍裡沒有能剋對手的隊員時，仍會推薦可以出戰的隊員並說明原因（抵抗對手招式、沒有屬性優勢，或全隊被剋時的相對最好），並建議可以帶哪些屬性的招式；沒有該避開的隊員時不顯示「別用」。沒設招式的隊員會以橘色標示，點卡片的「招　未設定」、編輯清單的那一列，或查對手的提示，就能直接設定招式。招式頁全圖鑑都能從招式清單挑；舊隊伍只選了招式屬性的隊員會保留原本的屬性，並提示改選招式。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-opponent-zh.png" width="402" height="874" alt="相剋分頁：查對手，選了地面">
+          <img src="manual/manual-matchup-opponent-zh.png" width="402" height="874" alt="對戰分頁：查對手，選了地面">
           <figcaption>查對手：地面要用水、草、冰打；隊伍沒有能剋地面的隊員，推薦抗地面的盔甲鳥，並建議帶水、草、冰屬性的招式。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-team-zh.png" width="402" height="874" alt="相剋分頁：我的隊伍">
+          <img src="manual/manual-matchup-team-zh.png" width="402" height="874" alt="對戰分頁：我的隊伍">
           <figcaption>我的隊伍：每隻的弱點、抗性與招式屬性；沒設招式的隊員標示「未設定」，點一下就能設定。</figcaption>
         </figure>
       </div>
+      <p><strong>模擬</strong>（1.9.0 起）：第三段，上方可切「一對一」與「三對三」。「一對一」挑一隻我方（從我的隊伍或聯盟排名）和一隻對手（從聯盟排名，或在「查對手」搜尋名字後點「模擬對戰」），再選雙方各用幾個防護罩（0–2），就會顯示結果：例如「我方險勝」與一句白話說明，下面有 0–1000 的評分（500 是平手，越高代表我方贏得越多）、剩餘 HP，以及九種防護罩組合的對照表，點其中一格可以切換。隊員有填自己的 IV 時，另外列出用預設 IV 的結果，讓你知道 IV 有沒有改變勝負。「三對三」把我的隊伍每一隻分別對上你選的三隻對手，排成一張表，並列出每隻幾勝幾負，以及隊伍裡沒有人打得贏的對手；這是九場一對一，不模擬換人，點一格可以到「一對一」看細節。</p>
+      <p>隊員要先選好招式（一般招式 1 個、蓄力招式至少 1 個）才能模擬；只選了招式屬性的隊員會提示先選招式。在「我的隊伍」編輯隊員時可以填 IV、等級與暗影，沒填就用預設 IV；隊員卡上的「對上排行前段」會列出這隻對聯盟排名前 20 名在 0、1、2 個防護罩時的勝負。模擬全部在手機上計算，不需要網路；雙方都由 App 自動出招，和實際對戰會有出入，請當作參考。第一次進「模擬」會有三步驟提示，旁邊的「?」隨時可以打開說明。</p>
 
       <h3 id="zh-settings">7. 主頁與設定</h3>
-      <p>點底部最左邊的「主頁」。最上面是訓練師等級，點一下就能改。「功能」有三個捷徑：「我的隊伍」到相剋分頁的隊伍，「聯盟排名」到精靈分頁的排名，「手動輸入」不用截圖，直接填名稱、CP、HP 與星塵來計算；還沒設定訓練師等級時會先問一次。「功能」下方可能有一則原生廣告。最下面的「關於」有 App 版本、隱私權政策與支援網站。</p>
+      <p>點底部最左邊的「主頁」。最上面是訓練師等級，點一下就能改。「功能」有三個捷徑：「我的隊伍」到對戰分頁的隊伍，「聯盟排名」到精靈分頁的排名，「手動輸入」不用截圖，直接填名稱、CP、HP 與星塵來計算；還沒設定訓練師等級時會先問一次。「功能」下方可能有一則原生廣告。最下面的「關於」有 App 版本、隱私權政策與支援網站。</p>
       <p><strong>去除廣告</strong>在主頁的「功能」下面：點價格完成購買後，所有廣告會立刻消失，這一區改為顯示「已去除廣告」。換手機或重裝後廣告又出現時，用購買時的 Apple 帳號按「恢復購買」。</p>
       <p>點主頁右上角的齒輪打開<strong>設定</strong>，左上角的返回鍵回到主頁。等級上限決定排名時最多養到幾級：40 不用 XL 糖果，50 用 XL 糖果，51 是正港好夥伴再加 1 級。IV 保底排除不可能出現的組合，例如團體戰、孵蛋、研究的 IV 至少是 10。預設聯盟決定結果頁與收藏先顯示哪一個聯盟。這些設定會同時套用到結果頁與收藏，預設聯盟也是聯盟排名一開始顯示的聯盟。「資料來源」列出聯盟排名的出處（PvPoke.com）與 MIT 授權全文。改名格式有 6 種模板（種類、三項 IV、IV%、等級、招式屬性或 PvP 名次的組合），上方有兩個預覽；遊戲暱稱最多 12 字、長度不超過 24（中文與圈號算 3、英數字算 1），太長時會先縮短種類名稱。</p>
       <div class="manual-shots-row">
@@ -285,7 +287,7 @@
       <h2>About the app</h2>
       <ul>
         <li><strong>One screenshot</strong>: If the name, CP, HP, and power-up stardust are readable, the result opens immediately, including level 41 and up (11,000 stardust and more) and powered-up half levels. A missing value shows an error and is not saved to history.</li>
-        <li><strong>Five tabs</strong>: Home, Dex, IV, Saved, and Matchups, with a house, a paw, a function, a star, and a shield as icons. The app opens on IV. Home holds shortcuts to common tools, Remove Ads, and About; the gear at its top right opens Settings.</li>
+        <li><strong>Five tabs</strong>: Home, Dex, IV, Saved, and Battle, with a house, a paw, a function, a star, and a shield as icons. The app opens on IV. Home holds shortcuts to common tools, Remove Ads, and About; the gear at its top right opens Settings.</li>
         <li><strong>Dex</strong>: Search by number or name; each card shows its types. Open a page for base stats, type, evolution, moves, CP/HP by level, and its rank in each league. Level-50 max CP and HP after evolution are reference figures. Dex and move data can refresh from Firebase Storage (<code>catalog/v2/catalog.json</code>) and uses the copy bundled in the app when offline.</li>
         <li><strong>League Rankings</strong>: Switch the Dex tab to League Rankings to see rank, score, and recommended moves for the top species in Little Cup, Great, Ultra, and Master League. Tap a row for its detail page, or long-press to add it to My Team with its recommended moves. Rankings come from PvPoke.com, can refresh from Firebase Storage, and use the bundled copy when offline.</li>
         <li><strong>Trainer level</strong>: Optional, set on the IV tab, in Home, or in Settings. It lines up the level range on the summary and is not part of the CP formula. With it unset, one stardust cost can still match more than one level.</li>
@@ -293,15 +295,15 @@
         <li><strong>Power up to any level</strong>: Tap an IV set in the details table and pick a target level (Lv 1–51, with 40 / 50 / 51 shortcuts) to see the resulting CP and HP and the Stardust, Candy, and XL Candy needed. It follows the Lucky and Purified switches at the top of the result.</li>
         <li><strong>Mega Evolution</strong> (from 1.8.2): For Pokémon that can Mega Evolve, results show the CP, HP, types, weaknesses, resistances, and Mega Energy after Mega Evolving. Dex pages list every Mega form too.</li>
         <li><strong>PvP</strong>: Results list the rank and percent of rank 1 in Little Cup, Great, Ultra, and Master League for every evolution stage. Each league is one summary row you tap to expand in place; tap an IV set to see its best level, CP, attack, and the Stardust, Candy, and XL Candy needed to get there. Saved cards show the best rank.</li>
-        <li><strong>Matchups</strong>: Check types during a battle. In Opponent, pick one or two types or search a name to see what hits it hard, what to avoid, and which team member to send in or keep out. In My Team, save three members per league and see each one’s weaknesses and resistances at a glance. Every type has an icon, so similar types such as Water, Ice, and Dragon are easy to tell apart.</li>
+        <li><strong>Battle</strong> (called Matchups before 1.9.0): Get ready for a battle, in three sections. In Opponent, pick one or two types or search a name to see what hits it hard, what to avoid, and which team member to send in or keep out. In My Team, save three members per league and see each one’s weaknesses and resistances at a glance. Every type has an icon, so similar types such as Water, Ice, and Dragon are easy to tell apart. Simulate (from 1.9.0) takes one of yours and one opponent and shows who wins and by how much, or lays your whole team against three opponents in one table; everything runs on your phone with no network needed.</li>
         <li><strong>Settings</strong>: Tap the gear at the top right of Home. PvP level cap (40 / 50 / 51), IV floor, default league, nickname format (6 templates), trainer level, and the data source and license for league rankings. The yellow segmented controls switch with a tap or a sideways drag.</li>
         <li><strong>On this device</strong>: History stores the reading and a photo identifier, <strong>not the image file</strong>. Saved stores only the IV set you starred, plus the Shadow, Purified, and Lucky tags and moves you set. Battle teams store only the species and move choices.</li>
-        <li><strong>Ads</strong>: The IV tab may show a native ad under Appraise, and the results screen may show a banner, the Matchups tab may show one native ad under the type grid or the first team card, and the Dex and League Rankings lists may each show one native ad near the top (not while searching), the Saved tab may show one native ad after the first entry (not while searching or filtering), and Home may show one under Tools. Settings, the Dex detail page, and the pages opened from Saved do not. The app asks for photo access, and ads may ask for tracking permission (ATT); declining uses non-personalized ads. Details are on the <a href="privacy.html">Privacy</a> page.</li>
+        <li><strong>Ads</strong>: The IV tab may show a native ad under Appraise, and the results screen may show a banner, the Battle tab may show one native ad under the type grid, the first team card, or the simulation result, and the Dex and League Rankings lists may each show one native ad near the top (not while searching), the Saved tab may show one native ad after the first entry (not while searching or filtering), and Home may show one under Tools. Settings, the Dex detail page, and the pages opened from Saved do not. The app asks for photo access, and ads may ask for tracking permission (ATT); declining uses non-personalized ads. Details are on the <a href="privacy.html">Privacy</a> page.</li>
         <li><strong>Remove Ads</strong>: A one-time purchase in Home removes every ad in the app. You do not need to sign up for anything. On a new phone or after reinstalling, tap Restore Purchases with the same Apple Account.</li>
       </ul>
 
       <h2>User guide</h2>
-      <p>The Dex, IV, results, and Saved pictures are interface mockups with no in-game artwork. The photo-permission, trainer-level, PvP, Matchups, Home, and Settings pictures are simulator screens. Type size may differ on a device.</p>
+      <p>The Dex, IV, results, and Saved pictures are interface mockups with no in-game artwork. The photo-permission, trainer-level, PvP, Battle, Home, and Settings pictures are simulator screens. Type size may differ on a device.</p>
       <nav class="toc" aria-label="Guide contents">
         <ol>
           <li><a href="#en-dex">Dex</a></li>
@@ -309,7 +311,7 @@
           <li><a href="#en-trainer">Trainer level</a></li>
           <li><a href="#en-results">Results and Saved</a></li>
           <li><a href="#en-pvp">PvP ranks and nicknames</a></li>
-          <li><a href="#en-matchup">Matchups</a></li>
+          <li><a href="#en-matchup">Battle</a></li>
           <li><a href="#en-settings">Home and settings</a></li>
           <li><a href="#en-history">History and the photo grid</a></li>
         </ol>
@@ -403,21 +405,23 @@
         <figcaption>Saved: each card shows the best rank.</figcaption>
       </figure>
 
-      <h3 id="en-matchup">6. Matchups</h3>
-      <p>Open the Matchups tab. In Opponent, pick one or two of the opponent’s types, or search a name at the top (English name or number also works). Below you see which types hit it hard (higher is better) and which to avoid. In My Team (it remembers the league you picked last), save a team of three for each league; each card lists weaknesses, resistances, and move types. Add members from a saved entry’s long-press menu (its moves come along) or the PvP section of a result. The lookup also tells you which team member to send in and which to avoid, and why (weak to it, or moves resisted). It uses the moves you set for each member, or the member’s own types if none are set. When no member hits the opponent super effectively, it still suggests who to send in and why (resists its attacks, no type disadvantage, or the best of the rest when the whole team is at a disadvantage), and suggests move types to bring; the Avoid row is hidden when no one needs to be avoided. Members without moves are marked in orange; tap “Moves: Not set” on a card, the member’s row in the editor, or the hint in Opponent to set their moves. The move picker lists moves for every species in the Dex; members saved with move types only keep those types, with a hint to pick their moves again.</p>
+      <h3 id="en-matchup">6. Battle</h3>
+      <p>Open the Battle tab (called Matchups before 1.9.0; the two pictures below were taken before the rename). It has three sections: Opponent, My Team, and Simulate. In Opponent, pick one or two of the opponent’s types, or search a name at the top (English name or number also works). Below you see which types hit it hard (higher is better) and which to avoid. In My Team (it remembers the league you picked last), save a team of three for each league; each card lists weaknesses, resistances, and move types. Add members from a saved entry’s long-press menu (its moves come along) or the PvP section of a result. The lookup also tells you which team member to send in and which to avoid, and why (weak to it, or moves resisted). It uses the moves you set for each member, or the member’s own types if none are set. When no member hits the opponent super effectively, it still suggests who to send in and why (resists its attacks, no type disadvantage, or the best of the rest when the whole team is at a disadvantage), and suggests move types to bring; the Avoid row is hidden when no one needs to be avoided. Members without moves are marked in orange; tap “Moves: Not set” on a card, the member’s row in the editor, or the hint in Opponent to set their moves. The move picker lists moves for every species in the Dex; members saved with move types only keep those types, with a hint to pick their moves again.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-opponent-en.png" width="402" height="874" alt="Matchups tab: Opponent with Ground picked">
+          <img src="manual/manual-matchup-opponent-en.png" width="402" height="874" alt="Battle tab: Opponent with Ground picked">
           <figcaption>Opponent: hit Ground with Water, Grass, or Ice. No member counters it, so the app suggests Skarmory, which resists Ground, and move types to bring.</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-team-en.png" width="402" height="874" alt="Matchups tab: My Team">
+          <img src="manual/manual-matchup-team-en.png" width="402" height="874" alt="Battle tab: My Team">
           <figcaption>My Team: weaknesses, resistances, and move types for each member; members without moves show “Not set”, and a tap opens their moves.</figcaption>
         </figure>
       </div>
+      <p><strong>Simulate</strong> (from 1.9.0): the third section, with a 1 vs 1 and 3 vs 3 switch at the top. In 1 vs 1, pick one of yours (from My Team or the league rankings) and one opponent (from the league rankings, or search a name in Opponent and tap Simulate battle), then choose how many shields each side uses (0–2). The result reads like “Close win” with a one-sentence summary, followed by a 0–1000 rating (500 is a tie, and higher is a bigger win for you), the HP left, and a table of all nine shield combinations; tap a cell to switch to it. If your team member has its own IVs, the same battle is also shown with the default IVs so you can see whether IVs change the outcome. 3 vs 3 plays each member of My Team against the three opponents you pick and lays the results out as a table, with each member’s wins and losses and any opponent nobody on your team beats. It is nine one-on-one battles, switching is not simulated, and tapping a cell opens it in 1 vs 1.</p>
+      <p>A team member needs its moves picked first (one Fast Attack and at least one Charged Attack); members with only move types are asked to pick moves. When editing a member in My Team you can enter its IVs, level, and Shadow status; without them the default IVs are used. Vs. Top Ranks on a team card lists that member’s results against the league’s top 20 with 0, 1, and 2 shields. Simulations run entirely on your phone with no network needed. Both sides are played automatically, so real battles can differ; treat the result as a guide. The first time you open Simulate you get a three-step tip, and the “?” next to the switch opens the guide at any time.</p>
 
       <h3 id="en-settings">7. Home and settings</h3>
-      <p>Home is the first tab. Trainer Level is at the top; tap it to change it. Tools has three shortcuts: My Team opens your team in Matchups, League Rankings opens the rankings in Dex, and Manual Entry calculates without a screenshot from the name, CP, HP, and Stardust you type in; if trainer level is not set, it asks once first. One native ad may appear under Tools. About, at the bottom, has the app version, the privacy policy, and the support site.</p>
+      <p>Home is the first tab. Trainer Level is at the top; tap it to change it. Tools has three shortcuts: My Team opens your team in Battle, League Rankings opens the rankings in Dex, and Manual Entry calculates without a screenshot from the name, CP, HP, and Stardust you type in; if trainer level is not set, it asks once first. One native ad may appear under Tools. About, at the bottom, has the app version, the privacy policy, and the support site.</p>
       <p><strong>Remove Ads</strong> is below Tools. Tap the price to buy it; every ad disappears at once and the section shows “Ads removed”. If ads come back on a new phone or after reinstalling, tap Restore Purchases with the Apple Account you bought it with.</p>
       <p>Tap the gear at the top right of Home to open <strong>Settings</strong>; the back button at the top left returns to Home. The level cap is how far a set is powered up when ranking: 40 uses no XL Candy, 50 uses XL Candy, and 51 adds the Best Buddy level. The IV floor leaves out sets that cannot occur, such as raid, egg, and research Pokémon, which have at least 10 in each IV. The default league is the one results and Saved show first. These settings apply to both results and Saved, and the default league is also the one League Rankings opens on. Data Sources lists where the league rankings come from (PvPoke.com) with the full MIT license. The nickname format has 6 templates (combinations of species, three IVs, IV%, level, move types, or PvP rank) with two previews. A nickname is at most 12 characters and 24 in length (CJK characters and circled numbers count 3, letters and digits count 1); the species name is shortened first when it runs long.</p>
       <div class="manual-shots-row">
