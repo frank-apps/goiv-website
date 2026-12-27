@@ -1,0 +1,214 @@
+{
+ "version": 1,
+ "generated": "2026-12-27T06:18:09Z",
+ "source": {
+  "name": "PvPoke",
+  "license": "MIT",
+  "commit": "2b9adddd7822643eb81a606d2669f2cdca561c84"
+ },
+ "cups": [
+  {
+   "id": "holiday-1500",
+   "cup": "holiday",
+   "cp": 1500,
+   "nameZH": "假日盃",
+   "nameEN": "Holiday Cup",
+   "start": "2026-12-15T21:00:00Z",
+   "end": "2026-12-29T21:00:00Z",
+   "include": [
+    {
+     "filterType": "type",
+     "values": [
+      "grass",
+      "normal",
+      "ice",
+      "ghost",
+      "flying",
+      "electric"
+     ]
+    }
+   ],
+   "exclude": [
+    {
+     "filterType": "tag",
+     "values": [
+      "mega"
+     ]
+    },
+    {
+     "filterType": "id",
+     "values": [
+      "morpeko_full_belly",
+      "minior_core",
+      "cramorant",
+      "mimikyu"
+     ]
+    }
+   ],
+   "top_meta": [
+    {
+     "speciesId": "annihilape",
+     "moves": [
+      "LOW_KICK",
+      "RAGE_FIST",
+      "ICE_PUNCH"
+     ]
+    },
+    {
+     "speciesId": "sableye_shadow",
+     "moves": [
+      "SHADOW_CLAW",
+      "FOUL_PLAY",
+      "DRAIN_PUNCH"
+     ]
+    },
+    {
+     "speciesId": "lopunny",
+     "moves": [
+      "LOW_KICK",
+      "TRIPLE_AXEL",
+      "THUNDER_PUNCH"
+     ]
+    },
+    {
+     "speciesId": "marowak_alolan",
+     "moves": [
+      "FIRE_SPIN",
+      "BONE_CLUB",
+      "SHADOW_BONE"
+     ]
+    },
+    {
+     "speciesId": "ninetales_alolan",
+     "moves": [
+      "POWDER_SNOW",
+      "WEATHER_BALL_ICE",
+      "CHILLING_WATER"
+     ]
+    },
+    {
+     "speciesId": "doublade",
+     "moves": [
+      "SHADOW_CLAW",
+      "SACRED_SWORD",
+      "IRON_HEAD"
+     ]
+    },
+    {
+     "speciesId": "aurorus",
+     "moves": [
+      "POWDER_SNOW",
+      "WEATHER_BALL_ICE",
+      "METEOR_BEAM"
+     ]
+    },
+    {
+     "speciesId": "snorlax",
+     "moves": [
+      "PSYWAVE",
+      "BODY_SLAM",
+      "EARTHQUAKE"
+     ]
+    },
+    {
+     "speciesId": "pyroar",
+     "moves": [
+      "INCINERATE",
+      "DARK_PULSE",
+      "SWIFT"
+     ]
+    },
+    {
+     "speciesId": "aegislash_shield",
+     "moves": [
+      "AEGISLASH_CHARGE_PSYCHO_CUT",
+      "SHADOW_BALL",
+      "GYRO_BALL"
+     ]
+    },
+    {
+     "speciesId": "spiritomb",
+     "moves": [
+      "SUCKER_PUNCH",
+      "ROCK_TOMB",
+      "SHADOW_BALL"
+     ]
+    },
+    {
+     "speciesId": "eelektrik",
+     "moves": [
+      "VOLT_SWITCH",
+      "AQUA_TAIL",
+      "LUNGE"
+     ]
+    },
+    {
+     "speciesId": "vigoroth_shadow",
+     "moves": [
+      "SCRATCH",
+      "BRICK_BREAK",
+      "ROCK_SLIDE"
+     ]
+    },
+    {
+     "speciesId": "furret",
+     "moves": [
+      "SUCKER_PUNCH",
+      "SWIFT",
+      "BRICK_BREAK"
+     ]
+    },
+    {
+     "speciesId": "cetitan",
+     "moves": [
+      "POWDER_SNOW",
+      "ICICLE_SPEAR",
+      "SUPER_POWER"
+     ]
+    },
+    {
+     "speciesId": "litleo",
+     "moves": [
+      "INCINERATE",
+      "FLAME_CHARGE",
+      "SWIFT"
+     ]
+    },
+    {
+     "speciesId": "lickilicky",
+     "moves": [
+      "ROLLOUT",
+      "BODY_SLAM",
+      "SHADOW_BALL"
+     ]
+    },
+    {
+     "speciesId": "pachirisu",
+     "moves": [
+      "VOLT_SWITCH",
+      "THUNDERBOLT",
+      "THUNDER_PUNCH"
+     ]
+    },
+    {
+     "speciesId": "dunsparce",
+     "moves": [
+      "ROLLOUT",
+      "DRILL_RUN",
+      "ROCK_SLIDE"
+     ]
+    },
+    {
+     "speciesId": "froslass",
+     "moves": [
+      "POWDER_SNOW",
+      "TRIPLE_AXEL",
+      "SHADOW_BALL"
+     ]
+    }
+   ],
+   "skipped": [],
+   "status": "ready"
+  }
+ ]
+}

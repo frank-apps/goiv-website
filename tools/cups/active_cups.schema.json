@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "active_cups.json",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["version", "generated", "source", "cups"],
+ "properties": {
+  "version": {"type": "integer", "enum": [1]},
+  "generated": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+  "source": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["name", "license", "commit"],
+   "properties": {
+    "name": {"type": "string", "enum": ["PvPoke"]},
+    "license": {"type": "string", "enum": ["MIT"]},
+    "commit": {"type": "string", "pattern": "^([0-9a-f]{40}|local)$"}
+   }
+  },
+  "cups": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "cup", "cp", "nameZH", "nameEN", "start", "end", "status", "include", "exclude", "top_meta", "skipped"],
+    "properties": {
+     "id": {"type": "string", "pattern": "^[a-z0-9_]+-(500|1500|2500|10000)$"},
+     "cup": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+     "cp": {"type": "integer", "enum": [500, 1500, 2500, 10000]},
+     "nameZH": {"type": "string", "minLength": 1},
+     "nameEN": {"type": "string", "minLength": 1},
+     "start": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+     "end": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+     "status": {"type": "string", "enum": ["ready", "rules_only", "unsupported"]},
+     "include": {"type": "array", "items": {"$comment": "filter", "type": "object", "additionalProperties": false, "required": ["filterType", "values"], "properties": {"filterType": {"type": "string", "minLength": 1}, "values": {"type": "array", "items": {"type": "string"}}, "includeShadows": {"type": "boolean"}}}},
+     "exclude": {"type": "array", "items": {"$comment": "filter", "type": "object", "additionalProperties": false, "required": ["filterType", "values"], "properties": {"filterType": {"type": "string", "minLength": 1}, "values": {"type": "array", "items": {"type": "string"}}, "includeShadows": {"type": "boolean"}}}},
+     "top_meta": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": ["speciesId", "moves"],
+       "properties": {
+        "speciesId": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "moves": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "string", "pattern": "^[A-Z0-9_]+$"}}
+       }
+      }
+     },
+     "skipped": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": ["speciesId", "reason"],
+       "properties": {"speciesId": {"type": "string"}, "reason": {"type": "string"}}
+      }
+     }
+    }
+   }
+  }
+ }
+}
