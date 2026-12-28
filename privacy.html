@@ -77,9 +77,9 @@
       <h2>截圖與暫存記憶體</h2>
       <p>您選擇的精靈摘要截圖僅用於當次上傳與辨識流程，處理期間保留在裝置記憶體中；離開該流程或關閉相關畫面後即釋放，本 App 不會將照片存入相簿或長期儲存空間。</p>
       <h2>歷史紀錄</h2>
-      <p>本機歷史僅保存辨識與計算結果（例如種類、CP、HP、IV 組合等），<strong>不保存</strong>摘要截圖影像。對戰分頁（1.9.0 前稱「相剋」）的對戰隊伍只保存種類、招式選擇，以及您填寫的 IV、等級與暗影標記，同樣只留在您的裝置。對戰模擬全部在裝置上計算，不會把隊伍或模擬內容傳送到任何伺服器。</p>
+      <p>本機歷史僅保存辨識與計算結果（例如種類、CP、HP、IV 組合等），<strong>不保存</strong>摘要截圖影像。對戰分頁（1.9.0 前稱「相剋」）的對戰隊伍只保存種類、招式選擇，以及您填寫的 IV、等級與暗影標記，同樣只留在您的裝置。對戰模擬與「智慧分析」（1.10.0 起）全部在裝置上計算，不會把隊伍、模擬或分析內容傳送到任何伺服器，也不使用任何線上 AI 服務。</p>
       <h2>圖鑑資料（Firebase Storage）</h2>
-      <p>物種名稱與三圍等<strong>數值 JSON</strong>會從 Firebase Storage（bucket：<code>goiv-app.firebasestorage.app</code>）下載以支援計算。該資料不含角色圖或官方立繪，本 App 也不從外部圖庫載入圖片。聯盟排名的數值 JSON（名次、分數、推薦招式，資料來源 PvPoke.com，MIT License）也從同一個 bucket 下載，同樣不含圖片。</p>
+      <p>物種名稱與三圍等<strong>數值 JSON</strong>會從 Firebase Storage（bucket：<code>goiv-app.firebasestorage.app</code>）下載以支援計算。該資料不含角色圖或官方立繪，本 App 也不從外部圖庫載入圖片。聯盟排名的數值 JSON（名次、分數、推薦招式，資料來源 PvPoke.com，MIT License）也從同一個 bucket 下載，同樣不含圖片。限定盃賽的規則與排行（1.10.0 起）是一個數值 JSON，從本網站（GitHub Pages，<code>frank-apps.github.io</code>）下載；這個請求不帶您的隊伍或任何個人資料，GitHub 可能依其政策記錄連線的 IP 位址。</p>
       <h2>當機報告（Firebase Crashlytics）</h2>
       <p>Firebase Crashlytics 只收集<strong>未捕捉的當機</strong>與除錯資訊，協助修復穩定性問題。不會上傳螢幕截圖，也不會將 CP、HP、種類寫進自訂紀錄。</p>
       <h2>廣告（Google AdMob）</h2>
@@ -89,7 +89,7 @@
       <p>「去除廣告」由 Apple 處理付款。App 不需要帳號，開發者不會收到您的姓名、付款方式或 Apple 帳號；App 只向 Apple 查詢這項購買是否有效，並把結果記在您的裝置上。購買紀錄不會上傳到開發者的伺服器。</p>
       <h2>我們不出售個人資料</h2>
       <p>我們不會出售您的個人資料。</p>
-      <p><em>最後更新：2026-12-25。政策隨 App 功能調整時可能更新，請以本頁最新內容為準。</em></p>
+      <p><em>最後更新：2026-12-28。政策隨 App 功能調整時可能更新，請以本頁最新內容為準。</em></p>
     </section>
     <section id="en" lang="en" hidden>
       <p>This policy describes how Poke IV (“the app”) handles information. By using the app, you acknowledge the practices below.</p>
@@ -98,9 +98,9 @@
       <h2>Screenshots and memory</h2>
       <p>Summary screenshots you select are used only for the current upload and recognition flow, held in device memory during processing, and released when you leave that flow or dismiss the related screens. The app does not save photos to your photo library or long-term storage.</p>
       <h2>History</h2>
-      <p>On-device history stores recognition and calculation results only (e.g., species, CP, HP, IV sets). It does <strong>not</strong> store summary screenshot images. Battle teams in the Battle tab (called Matchups before 1.9.0) store only the species, move choices, and the IVs, level, and Shadow status you enter, and also stay on your device. Battle simulations run entirely on your device; your team and simulations are not sent to any server.</p>
+      <p>On-device history stores recognition and calculation results only (e.g., species, CP, HP, IV sets). It does <strong>not</strong> store summary screenshot images. Battle teams in the Battle tab (called Matchups before 1.9.0) store only the species, move choices, and the IVs, level, and Shadow status you enter, and also stay on your device. Battle simulations and Smart Analysis (from 1.10.0) run entirely on your device; your team, simulations, and analysis are not sent to any server, and no online AI service is used.</p>
       <h2>Species data (Firebase Storage)</h2>
-      <p>Numeric JSON (names, base stats, etc.) is downloaded from Firebase Storage (bucket: <code>goiv-app.firebasestorage.app</code>) to power calculations. This data contains no character art or official artwork, and the app does not load images from an external image library. League ranking data (ranks, scores, and recommended moves; source PvPoke.com, MIT License) is downloaded as numeric JSON from the same bucket and also contains no images.</p>
+      <p>Numeric JSON (names, base stats, etc.) is downloaded from Firebase Storage (bucket: <code>goiv-app.firebasestorage.app</code>) to power calculations. This data contains no character art or official artwork, and the app does not load images from an external image library. League ranking data (ranks, scores, and recommended moves; source PvPoke.com, MIT License) is downloaded as numeric JSON from the same bucket and also contains no images. The rules and rankings of limited cups (from 1.10.0) are one numeric JSON file downloaded from this website (GitHub Pages, <code>frank-apps.github.io</code>); the request carries neither your team nor any personal data, and GitHub may log the connecting IP address under its own policies.</p>
       <h2>Crash reports (Firebase Crashlytics)</h2>
       <p>Firebase Crashlytics collects only <strong>uncaught crashes</strong> and debugging information to improve stability. Screenshots are not uploaded, and CP, HP, or species are not sent as custom log fields.</p>
       <h2>Advertising (Google AdMob)</h2>
@@ -110,7 +110,7 @@
       <p>Apple processes the payment for Remove Ads. The app has no accounts, and the developer does not receive your name, payment method, or Apple Account. The app only asks Apple whether the purchase is valid and keeps the answer on your device. Purchase records are not uploaded to the developer’s servers.</p>
       <h2>We do not sell personal data</h2>
       <p>We do not sell your personal information.</p>
-      <p><em>Last updated: 2026-12-25. This policy may change as app features evolve; refer to this page for the current version.</em></p>
+      <p><em>Last updated: 2026-12-28. This policy may change as app features evolve; refer to this page for the current version.</em></p>
     </section>
     <footer>
       <p id="footer-zh">Poke IV — 隱私權政策</p>
