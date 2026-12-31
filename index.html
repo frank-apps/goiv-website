@@ -4,6 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Poke IV：個體值 IV 計算機</title>
+  <meta name="description" content="給 Pokémon GO 玩家的 IV 計算 App：從一張摘要截圖反推 IV 與等級，查 PvP 聯盟排名、屬性相剋，模擬隊伍對戰。支援 iPhone 與 iPad。">
+  <link rel="canonical" href="https://frank-apps.github.io/goiv-website/">
+  <meta name="apple-itunes-app" content="app-id=6819351001">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Poke IV">
+  <meta property="og:title" content="Poke IV：一張摘要截圖，算出 IV">
+  <meta property="og:description" content="給 Pokémon GO 玩家的 IV 計算 App：從一張摘要截圖反推 IV 與等級，查 PvP 聯盟排名、屬性相剋，模擬隊伍對戰。支援 iPhone 與 iPad。">
+  <meta property="og:url" content="https://frank-apps.github.io/goiv-website/">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://frank-apps.github.io/goiv-website/store/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Poke IV：一張摘要截圖，算出 IV">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     :root {
       --accent: #FFCB05;
@@ -51,6 +65,20 @@
     ul, ol { padding-left: 1.25rem; }
     li { margin-bottom: 0.35rem; }
     .lead { font-size: 1.05rem; }
+    .store-cta { margin: 1.25rem 0; }
+    .store-btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--text);
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .store-btn:hover { background: #f2bf00; }
+    .store-btn:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+    .store-note { display: block; margin-top: 0.5rem; font-size: 0.85rem; color: var(--muted); }
     .manual-shots-row {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -123,6 +151,11 @@
     <section id="zh" lang="zh-Hant">
       <p class="lead">Poke IV 從相簿選 <strong>1 張遊戲內精靈摘要截圖</strong>，在裝置上辨識名稱、CP、HP 與強化星塵，並依圖鑑數值<strong>反推可能的 IV 組合與等級</strong>。計算、歷史與收藏都留在這台 iPhone 或 iPad。</p>
 
+      <p class="store-cta">
+        <a class="store-btn" id="store-zh-top" href="https://apps.apple.com/tw/app/id6819351001">在 App Store 下載</a>
+        <span class="store-note">免費下載，需要 iOS／iPadOS 18 以上。含廣告，可一次購買永久移除。</span>
+      </p>
+
       <h2>產品介紹</h2>
       <ul>
         <li><strong>摘要截圖</strong>：一次一張。讀得到名稱、CP、HP 與強化星塵就直接顯示結果，等級 41 以上（強化星塵 11,000 起）與強化過的半級也算得出來。圖裡缺這些資料時會提示錯誤，不會寫進歷史。</li>
@@ -135,6 +168,7 @@
         <li><strong>超級進化</strong>（1.8.2 起）：可以超級進化的種類，結果頁會列出超級進化後的 CP、HP、屬性、弱點、抗性與需要的超級能量；圖鑑詳細頁也列出各個超級進化型態。</li>
         <li><strong>PvP</strong>：結果頁列出小小盃、超級、高級、大師聯盟的名次（Rank）與佔 Rank 1 的百分比，進化鏈每一階都算。每個聯盟一行摘要，點一下就地展開；點一組 IV 可看最佳等級、CP、實際攻擊，以及養到該等級需要的星塵、糖果與 XL 糖果。收藏牌卡會標出最佳名次。</li>
         <li><strong>對戰</strong>（1.9.0 前叫「相剋」）：對戰前的準備，分成四段。「查對手」選 1–2 個屬性或搜尋名字，看該用什麼打、別用什麼，以及隊伍裡該派誰、別派誰；「我的隊伍」每個聯盟存 3 隻，一眼看到每隻的弱點與抗性。屬性都附上圖示，水、冰、龍這類相似屬性也好分辨。「模擬」（1.9.0 起）挑一隻我方和一隻對手，直接看誰贏、贏多少，也能把整個隊伍對上三隻對手排成一張表。「分析」（1.10.0 起）按一下「智慧分析」，把隊伍對上聯盟排行前 20 名，告訴你誰適合先發、隊伍的弱點在哪、該補什麼屬性的招式，進行中的限定盃賽也能選。模擬與分析都在手機上計算。</li>
+        <li><strong>分享圖卡</strong>（1.11.1 起）：把結果做成一張圖卡，傳給朋友或存到相簿。圖卡不含你的截圖、暱稱與訓練師等級。</li>
         <li><strong>設定</strong>：點主頁右上角的齒輪。PvP 等級上限（40／50／51）、IV 保底、預設聯盟、改名格式（6 種模板）、訓練師等級，以及聯盟排名的資料來源與授權。黃色分段膠囊可以點，也可以左右拖曳切換。</li>
         <li><strong>本機資料</strong>：歷史只存辨識結果與相簿識別碼，<strong>不存截圖檔</strong>。收藏只存你點下的那一組 IV，以及你設定的暗影、淨化、亮晶晶標記與招式。對戰隊伍只存種類與招式選擇。</li>
         <li><strong>廣告</strong>：IV 頁在「幫精靈評價」下方可能出現原生廣告，結果頁底部可能有橫幅，對戰分頁的屬性格、第一張隊伍卡或模擬結果下方可能有一張原生廣告，精靈分頁的圖鑑與聯盟排名列表上方附近各可能有一張原生廣告（搜尋時不顯示），收藏分頁第一張收藏後可能有一張原生廣告（搜尋或篩選時不顯示），主頁「功能」下方可能有一張原生廣告。設定、圖鑑詳細頁，以及從收藏打開的頁面沒有廣告。第一次會問相簿權限；廣告可能再問追蹤許可（ATT），拒絕後改為非個人化。細節見<a href="privacy.html">隱私權</a>。</li>
@@ -203,9 +237,10 @@
       </figure>
 
       <h3 id="zh-results">4. 結果與收藏</h3>
-      <p>結果頁有百分比環、攻擊／防禦／體力 IV、等級滑桿與建議。範圍超過約 20 個百分點時，圓環顯示「?」。只用摘要截圖、組合超過 8 組時，「N個IV組合」旁有「?」，點開說明改掃評價畫面（看得到攻擊、防禦、HP 三條素質）可以縮小範圍；評價截圖通常只剩一組。打開「好夥伴加成」後，該等級的 CP、HP 會標出加成後的數字。右上角星號把<strong>目前這一組</strong>存進收藏。左上角關閉回到 IV 頁。截圖上辨識到的招式會列在「招式」區（手動輸入時不顯示）。結果頁底部可能有橫幅廣告。往下捲是進化、超級進化與 PvP 區塊，PvP 見下一節。</p>
+      <p>結果頁有百分比環、攻擊／防禦／體力 IV、等級滑桿與建議。範圍超過約 20 個百分點時，圓環顯示「?」。只用摘要截圖、組合超過 8 組時，「N個IV組合」旁有「?」，點開說明改掃評價畫面（看得到攻擊、防禦、HP 三條素質）可以縮小範圍；評價截圖通常只剩一組。打開「好夥伴加成」後，該等級的 CP、HP 會標出加成後的數字。右上角星號把<strong>目前這一組</strong>存進收藏，左邊的分享鈕把結果做成圖卡（1.11.1 起）。左上角關閉回到 IV 頁。截圖上辨識到的招式會列在「招式」區（手動輸入時不顯示）。結果頁底部可能有橫幅廣告。往下捲是進化、超級進化與 PvP 區塊，PvP 見下一節。</p>
       <p>在 IV 詳情表格點一組，表格下方會出現「強化到指定等級」：用 −／＋ 或 Lv 40、50、51 快捷挑目標等級，看強化後的 CP、HP 與星塵、糖果、XL 糖果。50 級以上靠正港好夥伴加成，不花資源。亮晶晶（星塵減半）與暗影的「淨化後」開關在好夥伴加成下方，這張卡與 PvP 都跟著算。摘要有亮晶晶標記時自動用減半星塵推算，開關會自動打開；手動輸入也有開關。IV 組合表下方是改名字串卡：依設定的改名格式產生一個名稱，按「複製」回遊戲改名時貼上；IV 還有多組時，IV% 用最低值。</p>
       <p><strong>超級進化</strong>（1.8.2 起）：這隻或牠的進化可以超級進化時，進化下方會多一個「超級進化」區塊。用同一組 IV 列出目前等級與 Lv 40、50、51 超級進化後的 CP、HP，以及比原本多多少 CP、屬性變化、弱點、抗性與需要的超級能量（首次與之後）。例如勾魂眼 CP 802，超級進化後約 CP 1059–1075。噴火龍這類有 X、Y 兩種型態的可以切換；暗影要先打開「淨化後」。數值不含超級進化等級的額外加成。</p>
+      <p><strong>分享圖卡</strong>（1.11.1 起）：點分享鈕會打開系統分享選單，可以傳到通訊軟體、社群，或選「儲存影像」存到相簿，第一次儲存時 iOS 會詢問相簿權限。圖卡有種類、IV、CP、HP、等級與 App Store 的 QR code，不含截圖、暱稱與訓練師等級。只有一組結果，或先點選一組 IV 時，會加上名次最好的聯盟；還有多組時顯示範圍。從收藏打開的結果也可以分享。</p>
       <p>底部「收藏」可搜尋名稱、編號或 CP。牌卡會標出這組 IV 在預設聯盟的最佳名次，例如「GL #1 · 100.0% · 哈克龍」。點牌卡會先顯示「載入中…」，再開結果，而且只呈現當初收藏的那一組 IV；淨化、亮晶晶開關與強化成本跟著收藏的標記。收藏時會記下暗影、淨化、亮晶晶標記，以及截圖上辨識到的招式；牌卡在名字旁標出標記，下方列出招式，舊收藏顯示「標記未設定」。長按牌卡可「編輯標記與招式」或加入對戰隊伍（會帶上招式），左滑可刪除；搜尋框下方的問號會說明這些操作。右上角兩顆黃色按鈕可排序（收藏時間、IV%、PvP 名次、圖鑑編號、CP）與篩選（暗影、淨化、亮晶晶、標記未設定、有招式、沒有招式），選擇會記住；篩選中會在搜尋框下方顯示篩選條件與筆數，可一鍵清除。第一張收藏後可能有一則原生廣告，搜尋或篩選時不顯示。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
@@ -278,7 +313,7 @@
       </div>
 
       <h3 id="zh-settings">7. 主頁與設定</h3>
-      <p>點底部最左邊的「主頁」。最上面是訓練師等級，點一下就能改。「功能」有三個捷徑：「我的隊伍」到對戰分頁的隊伍，「聯盟排名」到精靈分頁的排名，「手動輸入」不用截圖，直接填名稱、CP、HP 與星塵來計算；還沒設定訓練師等級時會先問一次。「功能」下方可能有一則原生廣告。最下面的「關於」有 App 版本、隱私權政策與支援網站。</p>
+      <p>點底部最左邊的「主頁」。最上面是訓練師等級，點一下就能改。「功能」有三個捷徑：「我的隊伍」到對戰分頁的隊伍，「聯盟排名」到精靈分頁的排名，「手動輸入」不用截圖，直接填名稱、CP、HP 與星塵來計算；還沒設定訓練師等級時會先問一次。「功能」下方可能有一則原生廣告。最下面的「關於」有 App 版本、隱私權政策與支援網站；1.11.1 起還有「為 Poke IV 評分」，會打開 App Store 的評論頁，以及「分享 Poke IV」，把下載連結傳給朋友。</p>
       <p><strong>去除廣告</strong>在主頁的「功能」下面：點價格完成購買後，所有廣告會立刻消失，這一區改為顯示「已去除廣告」。換手機或重裝後廣告又出現時，用購買時的 Apple 帳號按「恢復購買」。</p>
       <p>點主頁右上角的齒輪打開<strong>設定</strong>，左上角的返回鍵回到主頁。等級上限決定排名時最多養到幾級：40 不用 XL 糖果，50 用 XL 糖果，51 是正港好夥伴再加 1 級。IV 保底排除不可能出現的組合，例如團體戰、孵蛋、研究的 IV 至少是 10。預設聯盟決定結果頁與收藏先顯示哪一個聯盟。這些設定會同時套用到結果頁與收藏，預設聯盟也是聯盟排名一開始顯示的聯盟。「資料來源」列出聯盟排名的出處（PvPoke.com）與 MIT 授權全文。改名格式有 6 種模板（種類、三項 IV、IV%、等級、招式屬性或 PvP 名次的組合），上方有兩個預覽；遊戲暱稱最多 12 字、長度不超過 24（中文與圈號算 3、英數字算 1），太長時會先縮短種類名稱。</p>
       <div class="manual-shots-row">
@@ -298,10 +333,19 @@
         <li>在 IV 頁左滑可刪一筆歷史。右上角垃圾桶會先詢問，再清除全部歷史，<strong>不會刪收藏</strong>。刪掉之後，那張照片會重新出現在選圖格。</li>
         <li>打開 IV 頁時，超過 90 天的歷史會清掉。收藏不受影響。</li>
       </ul>
+      <p class="store-cta">
+        <a class="store-btn" id="store-zh-bottom" href="https://apps.apple.com/tw/app/id6819351001">在 App Store 下載</a>
+        <span class="store-note">免費下載，需要 iOS／iPadOS 18 以上。含廣告，可一次購買永久移除。</span>
+      </p>
     </section>
 
     <section id="en" lang="en" hidden>
       <p class="lead">Poke IV reads one in-game <strong>summary screenshot</strong> from your photo library, recognizes the name, CP, HP, and power-up stardust on your device, and estimates possible IV sets and level. History and favorites stay on that iPhone or iPad.</p>
+
+      <p class="store-cta">
+        <a class="store-btn" id="store-en-top" href="https://apps.apple.com/app/id6819351001">Download on the App Store</a>
+        <span class="store-note">Free. Requires iOS or iPadOS 18 or later. Contains ads; a one-time purchase removes them.</span>
+      </p>
 
       <h2>About the app</h2>
       <ul>
@@ -315,6 +359,7 @@
         <li><strong>Mega Evolution</strong> (from 1.8.2): For Pokémon that can Mega Evolve, results show the CP, HP, types, weaknesses, resistances, and Mega Energy after Mega Evolving. Dex pages list every Mega form too.</li>
         <li><strong>PvP</strong>: Results list the rank and percent of rank 1 in Little Cup, Great, Ultra, and Master League for every evolution stage. Each league is one summary row you tap to expand in place; tap an IV set to see its best level, CP, attack, and the Stardust, Candy, and XL Candy needed to get there. Saved cards show the best rank.</li>
         <li><strong>Battle</strong> (called Matchups before 1.9.0): Get ready for a battle, in four sections. In Opponent, pick one or two types or search a name to see what hits it hard, what to avoid, and which team member to send in or keep out. In My Team, save three members per league and see each one’s weaknesses and resistances at a glance. Every type has an icon, so similar types such as Water, Ice, and Dragon are easy to tell apart. Simulate (from 1.9.0) takes one of yours and one opponent and shows who wins and by how much, or lays your whole team against three opponents in one table. Analysis (from 1.10.0) runs your team against a league’s top 20 with one tap on Smart Analysis and tells you who should lead, where the team is weak, and which move types to add; limited cups that are running can be picked too. Simulations and analysis both run on your phone.</li>
+        <li><strong>Share cards</strong> (from 1.11.1): Turn a result into an image to send to friends or save to your photos. It leaves out your screenshot, nickname, and trainer level.</li>
         <li><strong>Settings</strong>: Tap the gear at the top right of Home. PvP level cap (40 / 50 / 51), IV floor, default league, nickname format (6 templates), trainer level, and the data source and license for league rankings. The yellow segmented controls switch with a tap or a sideways drag.</li>
         <li><strong>On this device</strong>: History stores the reading and a photo identifier, <strong>not the image file</strong>. Saved stores only the IV set you starred, plus the Shadow, Purified, and Lucky tags and moves you set. Battle teams store only the species and move choices.</li>
         <li><strong>Ads</strong>: The IV tab may show a native ad under Appraise, and the results screen may show a banner, the Battle tab may show one native ad under the type grid, the first team card, or the simulation result, and the Dex and League Rankings lists may each show one native ad near the top (not while searching), the Saved tab may show one native ad after the first entry (not while searching or filtering), and Home may show one under Tools. Settings, the Dex detail page, and the pages opened from Saved do not. The app asks for photo access, and ads may ask for tracking permission (ATT); declining uses non-personalized ads. Details are on the <a href="privacy.html">Privacy</a> page.</li>
@@ -383,9 +428,10 @@
       </figure>
 
       <h3 id="en-results">4. Results and Saved</h3>
-      <p>Results show the percent ring, attack, defense, and HP IVs, a level slider, and a suggestion. A spread of about 20 points or more shows “?” in the ring. With a summary screenshot only and more than 8 combinations, a “?” next to “N IV combinations” explains that scanning the appraisal screen (with the Attack, Defense, and HP bars) narrows them down; an appraisal screenshot usually leaves one set. Buddy boost marks that level’s boosted CP and HP. The star at the top right saves <strong>the set you are viewing</strong>. Close returns to the IV tab. Moves recognized in the screenshot are listed under “Moves” (not shown for manual entry). A banner may sit at the bottom. Scroll down for evolutions, Mega Evolution, and PvP, which is covered next.</p>
+      <p>Results show the percent ring, attack, defense, and HP IVs, a level slider, and a suggestion. A spread of about 20 points or more shows “?” in the ring. With a summary screenshot only and more than 8 combinations, a “?” next to “N IV combinations” explains that scanning the appraisal screen (with the Attack, Defense, and HP bars) narrows them down; an appraisal screenshot usually leaves one set. Buddy boost marks that level’s boosted CP and HP. The star at the top right saves <strong>the set you are viewing</strong>, and the share button to its left turns the result into a card (from 1.11.1). Close returns to the IV tab. Moves recognized in the screenshot are listed under “Moves” (not shown for manual entry). A banner may sit at the bottom. Scroll down for evolutions, Mega Evolution, and PvP, which is covered next.</p>
       <p>Tap a set in the IV details table and “Power up to any level” appears under the table. Use − / + or the Lv 40, 50, and 51 shortcuts to pick a target level and see the resulting CP and HP and the Stardust, Candy, and XL Candy cost. Levels above 50 come from the Best Buddy boost and cost nothing. Lucky (half Stardust) and the purified switch for shadow Pokémon sit under Buddy boost, and both this card and PvP follow them. When the summary shows the Lucky label, the app calculates with the halved Stardust and turns the switch on for you; manual entry has the same switch. Below the IV table, the nickname card builds one name from the format chosen in Settings; tap Copy and paste it when renaming in the game. While several IV sets remain, IV% uses the lowest.</p>
       <p><strong>Mega Evolution</strong> (from 1.8.2): When this Pokémon or one of its evolutions can Mega Evolve, a Mega Evolution section appears below the evolutions. With the same IVs, it shows the CP and HP after Mega Evolving at the current level and at Lv 40, 50, and 51, how much CP it adds, the type change, weaknesses, resistances, and the Mega Energy needed (first time and later). For example, a CP 802 Sableye becomes about CP 1059–1075. Switch between X and Y for Pokémon such as Charizard. For shadow Pokémon, turn on the purified switch first. Extra boosts from Mega Levels are not included.</p>
+      <p><strong>Share cards</strong> (from 1.11.1): The share button opens the system share sheet. Send the card to a messaging or social app, or choose Save Image to keep it in your photos; iOS asks for photo access the first time you save. The card shows the species, IVs, CP, HP, level, and an App Store QR code, without your screenshot, nickname, or trainer level. With a single result, or after you tap an IV set, it adds the league with the best rank; with several sets it shows ranges. Results opened from Saved can be shared too.</p>
       <p>The Saved tab searches by name, number, or CP. Each card shows the set’s best rank in the default league, such as “GL #1 · 100.0% · Dragonair”. Tapping a card shows a loading state, then the result for only the IV set that was saved; the Purified and Lucky switches and the power-up cost follow its tags. Saving records the Shadow, Purified, and Lucky tags and any moves read from the screenshot; the card shows the tags next to the name and the moves below, and older entries show “Tags not set”. Long-press a card to edit its tags and moves or add it to a battle team (its moves come along), and swipe left to delete; the help button under the search field explains these. The two yellow buttons at the top right sort (date saved, IV%, PvP rank, Dex number, CP) and filter (Shadow, Purified, Lucky, Tags not set, Has Moves, No Moves), and your choices are remembered; while filtering, a row under the search field shows the filter and count with a clear button. One native ad may appear after the first entry, but not while searching or filtering.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
@@ -458,7 +504,7 @@
       </div>
 
       <h3 id="en-settings">7. Home and settings</h3>
-      <p>Home is the first tab. Trainer Level is at the top; tap it to change it. Tools has three shortcuts: My Team opens your team in Battle, League Rankings opens the rankings in Dex, and Manual Entry calculates without a screenshot from the name, CP, HP, and Stardust you type in; if trainer level is not set, it asks once first. One native ad may appear under Tools. About, at the bottom, has the app version, the privacy policy, and the support site.</p>
+      <p>Home is the first tab. Trainer Level is at the top; tap it to change it. Tools has three shortcuts: My Team opens your team in Battle, League Rankings opens the rankings in Dex, and Manual Entry calculates without a screenshot from the name, CP, HP, and Stardust you type in; if trainer level is not set, it asks once first. One native ad may appear under Tools. About, at the bottom, has the app version, the privacy policy, and the support site. From 1.11.1 it also has Rate Poke IV, which opens the App Store review page, and Share Poke IV, which sends the download link to a friend.</p>
       <p><strong>Remove Ads</strong> is below Tools. Tap the price to buy it; every ad disappears at once and the section shows “Ads removed”. If ads come back on a new phone or after reinstalling, tap Restore Purchases with the Apple Account you bought it with.</p>
       <p>Tap the gear at the top right of Home to open <strong>Settings</strong>; the back button at the top left returns to Home. The level cap is how far a set is powered up when ranking: 40 uses no XL Candy, 50 uses XL Candy, and 51 adds the Best Buddy level. The IV floor leaves out sets that cannot occur, such as raid, egg, and research Pokémon, which have at least 10 in each IV. The default league is the one results and Saved show first. These settings apply to both results and Saved, and the default league is also the one League Rankings opens on. Data Sources lists where the league rankings come from (PvPoke.com) with the full MIT license. The nickname format has 6 templates (combinations of species, three IVs, IV%, level, move types, or PvP rank) with two previews. A nickname is at most 12 characters and 24 in length (CJK characters and circled numbers count 3, letters and digits count 1); the species name is shortened first when it runs long.</p>
       <div class="manual-shots-row">
@@ -478,32 +524,41 @@
         <li>Swipe a history row to delete it. The trash button asks first, then clears all history and <strong>does not delete Saved</strong>. After either deletion, that photo shows in the grid again.</li>
         <li>Opening the IV tab removes history older than 90 days. Saved items stay.</li>
       </ul>
+      <p class="store-cta">
+        <a class="store-btn" id="store-en-bottom" href="https://apps.apple.com/app/id6819351001">Download on the App Store</a>
+        <span class="store-note">Free. Requires iOS or iPadOS 18 or later. Contains ads; a one-time purchase removes them.</span>
+      </p>
     </section>
 
     <section id="ja" lang="ja" hidden>
-      <p class="lead">Poke IVは、写真から<strong>ポケモンの概要画面のスクリーンショットを1枚</strong>選ぶだけで、名前、CP、HP、強化に必要なほしのすなを端末上で読み取り、図鑑の数値をもとに<strong>考えられるIV（個体値）の組み合わせとレベルを割り出す</strong>アプリです。計算結果、履歴、お気に入りは、すべてお使いのiPhoneまたはiPadに保存されます。</p>
+      <p class="lead">Poke IVは、写真から<strong>ポケモンの詳細画面のスクリーンショットを1枚</strong>選ぶだけで、名前、CP、HP、強化に必要なほしのすなを端末上で読み取り、図鑑の数値をもとに<strong>考えられるIV（個体値）の組み合わせとレベルを割り出す</strong>アプリです。計算結果、履歴、お気に入りは、すべてお使いのiPhoneまたはiPadに保存されます。</p>
+      <p class="store-cta">
+        <a class="store-btn" id="store-ja-top" href="https://apps.apple.com/jp/app/id6819351001">App Storeでダウンロード</a>
+        <span class="store-note">無料でダウンロードできます。iOS／iPadOS 18以降が必要です。広告が表示されますが、1回の購入で永久に削除できます。</span>
+      </p>
 
       <h2>アプリの紹介</h2>
       <ul>
-        <li><strong>概要画面のスクリーンショット</strong>：一度に1枚です。名前、CP、HP、強化のほしのすなを読み取れると、そのまま結果を表示します。レベル41以上（強化のほしのすなが11,000以上）や、強化後の0.5刻みのレベルにも対応しています。必要な情報が写っていない場合はエラーを表示し、履歴には残しません。</li>
+        <li><strong>詳細画面のスクリーンショット</strong>：一度に1枚です。名前、CP、HP、強化のほしのすなを読み取れると、そのまま結果を表示します。レベル41以上（強化のほしのすなが11,000以上）や、強化後の0.5刻みのレベルにも対応しています。必要な情報が写っていない場合はエラーを表示し、履歴には残しません。</li>
         <li><strong>日本語対応</strong>：画面の表示、ポケモンとわざの名前、日本語のゲーム画面の読み取りに、バージョン1.11.0から対応しています。</li>
         <li><strong>5つのタブ</strong>：画面下に「ホーム」「ポケモン」（図鑑）「IV」「お気に入り」「対戦」が並びます。アイコンは順に、家、足あと、関数、星、盾です。アプリを開くと「IV」が表示されます。「ホーム」には、よく使う機能へのショートカット、広告の削除、アプリの情報があり、右上の歯車が「設定」です。</li>
         <li><strong>図鑑</strong>：番号、日本語名、英語名で検索できます。カードにはタイプが表示され、タップすると種族値、タイプ、進化、わざ、レベルごとのCPとHP、各リーグの順位を確認できます。進化後のレベル50での最大CPと最大HPは参考値です。図鑑とわざのデータはFirebase Storageの <code>catalog/v2/catalog.json</code> から更新され、オフラインのときはアプリ内蔵のデータを使います。</li>
-        <li><strong>リーグランキング</strong>：「ポケモン」タブで「リーグランキング」に切り替えると、リトルカップ、スーパーリーグ、ハイパーリーグ、マスターリーグの上位の順位、スコア、おすすめのわざを見られます。行をタップすると詳細を表示し、長押しするとおすすめのわざごと「マイチーム」に追加できます。ランキングのデータはPvPoke.comによるもので、Firebase Storageから更新され、オフラインのときはアプリ内蔵のデータを使います。</li>
-        <li><strong>トレーナーレベル</strong>：設定は任意です。IV画面の左上、ホーム、設定のいずれかで変更できます。概要画面から読み取れるレベルの範囲を合わせるために使い、CPの計算式には影響しません。設定していないと、同じほしのすなに複数のレベルが当てはまることがあります。</li>
+        <li><strong>リーグランキング</strong>：「ポケモン」タブで「リーグランキング」に切り替えると、リトルカップ、スーパーリーグ、ハイパーリーグ、マスターリーグの上位の順位、スコア、おすすめのわざを見られます。行をタップすると詳細を表示し、長押しするとおすすめのわざごと「パーティ」に追加できます。ランキングのデータはPvPoke.comによるもので、Firebase Storageから更新され、オフラインのときはアプリ内蔵のデータを使います。</li>
+        <li><strong>トレーナーレベル</strong>：設定は任意です。IV画面の左上、ホーム、設定のいずれかで変更できます。詳細画面から読み取れるレベルの範囲を合わせるために使い、CPの計算式には影響しません。設定していないと、同じほしのすなに複数のレベルが当てはまることがあります。</li>
         <li><strong>結果</strong>：パーセントの円グラフ、こうげき／ぼうぎょ／HPのIV、レベルのスライダー、次にすることのアドバイスを表示します。相棒ブーストをオンにすると、そのレベルでブーストしたときのCPとHPを確認できます。範囲がとても広いときは、円グラフに「?」と表示されます。</li>
+        <li><strong>共有カード</strong>（1.11.1以降）：結果を1枚の画像にして、友だちに送ったり写真に保存したりできます。スクリーンショット、ニックネーム、トレーナーレベルはカードに含まれません。</li>
         <li><strong>指定レベルまで強化</strong>：IV詳細で組み合わせを1つタップし、目標レベル（Lv 1～51。40／50／51はワンタップで選択）を選ぶと、強化後のCPとHP、必要なほしのすな、アメ、アメXLがわかります。結果画面の上にある「キラ」と「リトレーン後」のスイッチが計算に反映されます。</li>
         <li><strong>メガシンカ</strong>：メガシンカできるポケモンの場合、メガシンカ後のCP、HP、タイプ、弱点、耐性、必要なメガエナジーを結果画面に表示します。図鑑の詳細にも、メガシンカ後の各フォルムを掲載しています。</li>
         <li><strong>PvP</strong>：リトルカップ、スーパーリーグ、ハイパーリーグ、マスターリーグでの順位と、1位に対する割合を、進化のすべての段階で表示します。リーグごとに1行にまとまっていて、タップするとその場で開きます。IVの組み合わせを1つタップすると、最適レベル、CP、実際のこうげき、そのレベルまでに必要なほしのすな、アメ、アメXLを確認できます。お気に入りのカードにも最高順位が表示されます。</li>
-        <li><strong>対戦</strong>：対戦前の準備に使う画面で、4つに分かれています。「相手検索」では、相手のタイプを1～2つ選ぶか名前で検索すると、有効なタイプ、避けたいタイプ、チームの誰を出すべきかがわかります。「マイチーム」にはリーグごとに3匹を保存でき、それぞれの弱点と耐性がひと目でわかります。タイプにはすべてアイコンが付いているので、みず、こおり、ドラゴンのような似た色のタイプも見分けやすくなっています。「模擬戦」では、自分と相手を1匹ずつ選んで、どちらがどれだけの差で勝つかを確認できます。チーム全体と相手3匹の結果を1つの表にまとめることもできます。「分析」で「スマート分析」をタップすると、チームをリーグランキングの上位20匹と対戦させ、おすすめの先発、チームの弱点、補いたいわざのタイプを提案します。開催中の限定カップも選べます。模擬戦と分析は、どちらも端末上で計算します。</li>
+        <li><strong>対戦</strong>：対戦前の準備に使う画面で、4つに分かれています。「相手検索」では、相手のタイプを1～2つ選ぶか名前で検索すると、有効なタイプ、避けたいタイプ、パーティの誰を出すべきかがわかります。「パーティ」にはリーグごとに3匹を保存でき、それぞれの弱点と耐性がひと目でわかります。タイプにはすべてアイコンが付いているので、みず、こおり、ドラゴンのような似た色のタイプも見分けやすくなっています。「模擬戦」では、自分と相手を1匹ずつ選んで、どちらがどれだけの差で勝つかを確認できます。パーティ全体と相手3匹の結果を1つの表にまとめることもできます。「分析」で「スマート分析」をタップすると、パーティをリーグランキングの上位20匹と対戦させ、おすすめの先発、パーティの弱点、補いたいわざのタイプを提案します。開催中の限定カップも選べます。模擬戦と分析は、どちらも端末上で計算します。</li>
         <li><strong>設定</strong>：ホーム右上の歯車をタップします。PvPのレベル上限（40／50／51）、IVの下限、デフォルトのリーグ、ニックネームの形式（6種類）、トレーナーレベルを変更でき、リーグランキングのデータソースとライセンスも確認できます。黄色の切り替えボタンは、タップでも左右のドラッグでも操作できます。</li>
-        <li><strong>端末に保存されるデータ</strong>：履歴に残るのは読み取った結果と写真の識別子だけで、<strong>スクリーンショットの画像は保存しません</strong>。お気に入りには、選んだIVの組み合わせ1つと、設定したシャドウ、ライト、キラのマーク、わざだけを保存します。対戦のチームには、ポケモンの種類とわざ、入力した場合はIV、レベル、シャドウの設定を保存します。</li>
-        <li><strong>広告</strong>：次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のチームカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの図鑑とリーグランキングの一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。初回は写真へのアクセスの許可を確認します。広告のためにトラッキングの許可（ATT）を確認することもあり、許可しない場合はパーソナライズされていない広告になります。詳しくは<a href="privacy.html#ja">プライバシー</a>をご覧ください。</li>
-        <li><strong>広告を削除</strong>：ホームで1回購入すると、App内のすべての広告が永久に削除されます。アカウント登録は不要です。機種変更や再インストールの後は、同じApple Accountで「購入を復元」をタップすると元に戻せます。</li>
+        <li><strong>端末に保存されるデータ</strong>：履歴に残るのは読み取った結果と写真の識別子だけで、<strong>スクリーンショットの画像は保存しません</strong>。お気に入りには、選んだIVの組み合わせ1つと、設定したシャドウ、ライト、キラのマーク、わざだけを保存します。対戦のパーティには、ポケモンの種類とわざ、入力した場合はIV、レベル、シャドウの設定を保存します。</li>
+        <li><strong>広告</strong>：次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のパーティカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの図鑑とリーグランキングの一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。初回は写真へのアクセスの許可を確認します。広告のためにトラッキングの許可（ATT）を確認することもあり、許可しない場合はパーソナライズされていない広告になります。詳しくは<a href="privacy.html#ja">プライバシー</a>をご覧ください。</li>
+        <li><strong>広告を削除</strong>：ホームで1回購入すると、アプリ内のすべての広告が永久に削除されます。アカウント登録は不要です。機種変更や再インストールの後は、同じApple Accountで「購入を復元」をタップすると元に戻せます。</li>
       </ul>
 
       <h2>使い方ガイド</h2>
-      <p>図鑑、IV、結果、お気に入りの画像は、ゲーム内の画面を含まない見本です。写真の選択、トレーナーレベル、PvP、対戦、ホーム、設定の画像は、シミュレータの画面です。実際の端末では文字の大きさが少し異なることがあります。<span data-ja-images="pending">現在、画像は英語版の画面を掲載しています。</span></p>
+      <p>図鑑、IV、結果、お気に入りの画像は、ゲーム内の画面を含まない見本です。写真の選択、トレーナーレベル、PvP、対戦、ホーム、設定の画像は、シミュレータの画面です。実際の端末では文字の大きさが少し異なることがあります。</p>
       <nav class="toc" aria-label="ガイドの目次">
         <ol>
           <li><a href="#ja-dex">図鑑</a></li>
@@ -520,67 +575,68 @@
       <h3 id="ja-dex">1. 図鑑</h3>
       <p>画面下の「ポケモン」をタップします。検索欄には番号、日本語名、英語名を入力でき、カードにはタイプが表示されます。行をタップすると詳細が開き、種族値、タイプと相性、進化、わざ、各リーグの順位を確認できます。スライダーでレベルごとのCPとHPの範囲も見られます。進化の欄にある、進化後のレベル50での最大CPと最大HPは参考値です。</p>
       <p>メガシンカできるポケモンには「メガシンカ」の欄があり、メガエナジー、タイプ、種族値、レベル50での最大CPを掲載しています。「メガ」「ゲンシ」「mega」で検索すると該当するポケモンが並び、「メガリザードン」のように名前を続けて入力することもできます。</p>
-      <p>検索欄の下で「リーグランキング」に切り替えられます。リーグを選ぶと、上位の順位、スコア、おすすめのわざが表示されます。行をタップすると詳細が開き、長押しすると「マイチーム」に追加できます。詳細の順位をタップすると、ランキングに戻ります。図鑑ではIVの計算は行いません。図鑑とリーグランキングの一覧には、それぞれネイティブ広告が1件表示されることがあります。</p>
+      <p>検索欄の下で「リーグランキング」に切り替えられます。リーグを選ぶと、上位の順位、スコア、おすすめのわざが表示されます。行をタップすると詳細が開き、長押しすると「パーティ」に追加できます。詳細の順位をタップすると、ランキングに戻ります。図鑑ではIVの計算は行いません。図鑑とリーグランキングの一覧には、それぞれネイティブ広告が1件表示されることがあります。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/asc-en-pokedex.jpg" width="402" height="874" alt="番号や名前で探せる図鑑の一覧">
+          <img src="store/asc-ja-pokedex.jpg" width="402" height="874" alt="番号や名前で探せる図鑑の一覧">
           <figcaption>図鑑の一覧：番号や名前で探せます。カードにはタイプが表示されます。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="store/asc-en-rankings.jpg" width="402" height="874" alt="4つのリーグのランキング">
+          <img src="store/asc-ja-rankings.jpg" width="402" height="874" alt="4つのリーグのランキング">
           <figcaption>リーグランキング：順位、スコア、おすすめのわざ。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="store/asc-en-detail.jpg" width="402" height="874" alt="わざとタイプ相性がわかる図鑑の詳細">
+          <img src="store/asc-ja-detail.jpg" width="402" height="874" alt="わざとタイプ相性がわかる図鑑の詳細">
           <figcaption>詳細：わざとタイプ相性。タイプにはすべてアイコンが付いています。</figcaption>
         </figure>
       </div>
 
       <h3 id="ja-iv">2. IVとスクリーンショットの選択</h3>
       <ol>
-        <li>ゲームでポケモンの概要画面（CP、HP、強化のほしのすなが表示される画面）を開き、スクリーンショットを撮ります。</li>
+        <li>ゲームでポケモンの詳細画面（CP、HP、強化のほしのすなが表示される画面）を開き、スクリーンショットを撮ります。</li>
         <li>アプリの「IV」タブを開き、黄色のボタン<strong>「ポケモンを評価する」</strong>をタップします。</li>
         <li>初めて写真を選ぶときは、アクセスの許可を確認します。写真を一覧に表示するために、アクセスを許可してください。詳しくは<a href="privacy.html#ja">プライバシー</a>をご覧ください。</li>
-        <li>一覧から概要画面のスクリーンショットを1枚タップします。「読み取り中」に続いて「計算中」と表示されます。</li>
+        <li>一覧から詳細画面のスクリーンショットを1枚タップします。「読み取り中」に続いて「計算中」と表示されます。</li>
         <li>読み取りに成功すると、同じ画面に結果が表示されます。お気に入りに追加するか、閉じるボタンでIV画面に戻ります。</li>
       </ol>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/asc-en-scan.jpg" width="402" height="874" alt="スクリーンショットを1枚選んで計算するIV画面">
+          <img src="store/asc-ja-scan.jpg" width="402" height="874" alt="スクリーンショットを1枚選んで計算するIV画面">
           <figcaption>「IV」タブ：スクリーンショットを1枚選ぶと、CP、HP、ほしのすなを読み取ります。</figcaption>
         </figure>
         <figure class="manual-shot">
           <img src="manual/manual-album-picker.png" width="402" height="874" alt="写真へのアクセスの許可を確認する画面">
-          <figcaption>写真へのアクセスの許可を確認するシステムの画面。プレビューの写真は写真アプリの中身で、このアプリの画面ではありません。</figcaption>
+          <figcaption>写真へのアクセスの許可を確認するシステムの画面。プレビューの写真は写真アプリの中身で、このアプリの画面ではありません。画像は中国語の表示です。</figcaption>
         </figure>
       </div>
-      <p><strong>IVを計算できないとき</strong>：説明の画面に切り替わり、スクリーンショットから読み取った数字の一覧が表示されます。読み間違いの可能性が最も高い項目は、黄色の背景と赤い文字で示し、正しいと思われる値も添えます。たとえばCP 6410の横に「隠れているか、読み間違いの可能性があります。641 かもしれません」と表示されます（CPがポケモンや吹き出しで隠れているときによく起こります）。CPまたはHPだけを読み取れないときは、タイトルが「CPを読み取れませんでした」となり、ほかの数字から考えられる範囲を表示します。疑わしい数字が見つからないときは、よくある原因を表示します。数字が隠れている、概要画面ではない、現在の最高の相棒である（CPが1レベル分高く表示されます）、メガシンカ中である、名前またはフォルムが違う、などです。「修正して再計算」をタップすると、読み取った値が入った手動入力が開き、疑わしい項目から修正できます。「スクリーンショットを選び直す」では別の画像を選べます。手動入力で計算できないときも、確認が必要な項目の下に赤い文字で案内を表示します。</p>
-      <p><strong>メガシンカ中のスクリーンショットの場合</strong>：メガシンカ中はCPが変わり、概要画面に強化のほしのすなも表示されないため、IVを計算できません。アプリは「メガシンカの状態のようです」と説明の画面でお知らせします。元の姿に戻ってから、もう一度スクリーンショットを撮ると計算できます。「手動入力」をタップすると、メガシンカ後のフォルムが選択され、読み取ったCPとHPが入った状態で始められます。カイオーガとグラードンの場合は「ゲンシカイキ」と表示されます。</p>
+      <p><strong>IVを計算できないとき</strong>：説明の画面に切り替わり、スクリーンショットから読み取った数字の一覧が表示されます。読み間違いの可能性が最も高い項目は、黄色の背景と赤い文字で示し、正しいと思われる値も添えます。たとえばCP 6410の横に「隠れているか、読み間違いの可能性があります。641 かもしれません」と表示されます（CPがポケモンや吹き出しで隠れているときによく起こります）。CPまたはHPだけを読み取れないときは、タイトルが「CPを読み取れませんでした」となり、ほかの数字から考えられる範囲を表示します。疑わしい数字が見つからないときは、よくある原因を表示します。数字が隠れている、詳細画面ではない、「最高の相棒」を相棒にしている（CPが1レベル分高く表示されます）、メガシンカ中である、名前またはフォルムが違う、などです。「修正して再計算」をタップすると、読み取った値が入った手動入力が開き、疑わしい項目から修正できます。「スクリーンショットを選び直す」では別の画像を選べます。手動入力で計算できないときも、確認が必要な項目の下に赤い文字で案内を表示します。</p>
+      <p><strong>メガシンカ中のスクリーンショットの場合</strong>：メガシンカ中はCPが変わり、詳細画面に強化のほしのすなも表示されないため、IVを計算できません。アプリは「メガシンカの状態のようです」と説明の画面でお知らせします。元の姿に戻ってから、もう一度スクリーンショットを撮ると計算できます。「手動入力」をタップすると、メガシンカ後のフォルムが選択され、読み取ったCPとHPが入った状態で始められます。カイオーガとグラードンの場合は「ゲンシカイキ」と表示されます。</p>
       <p>黄色のボタンの下にはネイティブ広告が1件表示されることがあり、その下に計算の履歴が並びます。「?」をタップすると説明が表示されます。履歴は90日間保存され、件数の上限はなく、左にスワイプすると1件ずつ削除できます。お気に入りに期限はありません。</p>
 
       <h3 id="ja-trainer">3. トレーナーレベル</h3>
-      <p>IV画面の左上にある黄色のボタンがトレーナーレベルです。1～80、または「設定しない」を選び、「完了」をタップします。ホームと設定からも変更できます。概要画面から読み取れるレベルを合わせるためだけに使い、CPの計算方法は変わりません。同じほしのすなに2つのレベルが当てはまるときは、トレーナーレベルを確認するか、1回強化してから計算し直すよう、結果画面で案内します。</p>
+      <p>IV画面の左上にある黄色のボタンがトレーナーレベルです。1～80、または「設定しない」を選び、「完了」をタップします。ホームと設定からも変更できます。詳細画面から読み取れるレベルを合わせるためだけに使い、CPの計算方法は変わりません。同じほしのすなに2つのレベルが当てはまるときは、トレーナーレベルを確認するか、1回強化してから計算し直すよう、結果画面で案内します。</p>
       <figure class="manual-shot">
-        <img src="manual/manual-trainer-level-en.png" width="402" height="874" alt="トレーナーレベルを選ぶホイール">
+        <img src="manual/manual-trainer-level-ja.png" width="402" height="874" alt="トレーナーレベルを選ぶホイール">
         <figcaption>トレーナーレベル：「設定しない」またはレベル1～80を選び、「完了」で保存します。</figcaption>
       </figure>
 
       <h3 id="ja-results">4. 結果とお気に入り</h3>
-      <p>結果画面には、パーセントの円グラフ、こうげき／ぼうぎょ／HPのIV、レベルのスライダー、アドバイスが表示されます。範囲が約20ポイントを超えると、円グラフは「?」になります。概要画面のスクリーンショットだけで計算して組み合わせが8通りを超えたときは、「○ 通りのIV」の横に「?」が付きます。タップすると、評価画面（こうげき・ぼうぎょ・HPの3本のバーが見える画面）をスキャンして絞り込む方法を説明します。評価画面のスクリーンショットなら、たいてい1通りに絞り込めます。「相棒ブースト」をオンにすると、そのレベルのCPとHPにブースト後の数字が表示されます。右上の星をタップすると、<strong>現在の組み合わせ</strong>をお気に入りに保存します。左上の閉じるボタンでIV画面に戻ります。スクリーンショットから読み取ったわざは「わざ」の欄に表示されます（手動入力のときは表示しません）。結果画面の下部にはバナー広告が表示されることがあります。下にスクロールすると、進化、メガシンカ、PvPの欄があります。PvPについては次の章で説明します。</p>
-      <p>IV詳細の表で組み合わせを1つタップすると、表の下に「指定レベルまで強化」が表示されます。－／＋、または Lv 40、50、51 のボタンで目標レベルを選ぶと、強化後のCPとHP、必要なほしのすな、アメ、アメXLを確認できます。50を超えるレベルは最高の相棒のブーストによるもので、コストはかかりません。相棒ブーストの下には、「キラ」（ほしのすな半分）と、シャドウポケモン用の「リトレーン後」のスイッチがあり、このカードとPvPの計算に反映されます。概要画面にキラのマークがあるときは、半分のほしのすなで自動的に計算し、スイッチも自動でオンになります。手動入力にも同じスイッチがあります。IVの表の下にあるのはニックネームのカードです。設定した形式でニックネームを作成し、「コピー」をタップすると、ゲームでそのまま貼り付けられます。IVが複数通り残っているとき、IV%は最低値を使います。</p>
+      <p>結果画面には、パーセントの円グラフ、こうげき／ぼうぎょ／HPのIV、レベルのスライダー、アドバイスが表示されます。範囲が約20ポイントを超えると、円グラフは「?」になります。詳細画面のスクリーンショットだけで計算して組み合わせが8通りを超えたときは、「○ 通りのIV」の横に「?」が付きます。タップすると、評価画面（こうげき・ぼうぎょ・HPの3本のバーが見える画面）をスキャンして絞り込む方法を説明します。評価画面のスクリーンショットなら、たいてい1通りに絞り込めます。「相棒ブースト」をオンにすると、そのレベルのCPとHPにブースト後の数字が表示されます。右上の星をタップすると、<strong>現在の組み合わせ</strong>をお気に入りに保存し、その左の共有ボタンで結果をカードにできます（1.11.1以降）。左上の閉じるボタンでIV画面に戻ります。スクリーンショットから読み取ったわざは「わざ」の欄に表示されます（手動入力のときは表示しません）。結果画面の下部にはバナー広告が表示されることがあります。下にスクロールすると、進化、メガシンカ、PvPの欄があります。PvPについては次の章で説明します。</p>
+      <p>IV詳細の表で組み合わせを1つタップすると、表の下に「指定レベルまで強化」が表示されます。－／＋、または Lv 40、50、51 のボタンで目標レベルを選ぶと、強化後のCPとHP、必要なほしのすな、アメ、アメXLを確認できます。50を超えるレベルは最高の相棒のブーストによるもので、コストはかかりません。相棒ブーストの下には、「キラ」（ほしのすな半分）と、シャドウポケモン用の「リトレーン後」のスイッチがあり、このカードとPvPの計算に反映されます。詳細画面にキラのマークがあるときは、半分のほしのすなで自動的に計算し、スイッチも自動でオンになります。手動入力にも同じスイッチがあります。IVの表の下にあるのはニックネームのカードです。設定した形式でニックネームを作成し、「コピー」をタップすると、ゲームでそのまま貼り付けられます。IVが複数通り残っているとき、IV%は最低値を使います。</p>
       <p><strong>メガシンカ</strong>：このポケモン、またはその進化先がメガシンカできるときは、進化の下に「メガシンカ」の欄が表示されます。同じIVで、現在のレベルと Lv 40、50、51 でメガシンカしたときのCPとHP、元のCPとの差、タイプの変化、弱点、耐性、必要なメガエナジー（初回と2回目以降）を確認できます。たとえばCP 802のヤミラミは、メガシンカするとCP 1059～1075くらいになります。リザードンのようにXとYの2つのフォルムがある場合は切り替えられます。シャドウポケモンは、先に「リトレーン後」をオンにしてください。数値には、メガレベルによる追加のブーストは含まれません。</p>
-      <p>画面下の「お気に入り」では、名前、番号、CPで検索できます。カードには、そのIVのデフォルトのリーグでの最高順位が「GL #1 · 100.0% · ハクリュー」のように表示されます。カードをタップすると「読み込み中…」に続いて結果が開き、保存したときのIVの組み合わせだけを表示します。リトレーンとキラのスイッチ、強化コストには、お気に入りのマークが反映されます。保存するときに、シャドウ、ライト、キラのマークと、スクリーンショットから読み取ったわざも記録します。カードの名前の横にマーク、その下にわざが表示され、マークの記録がない以前のお気に入りには「マーク未設定」と表示されます。カードを長押しすると、「マークとわざを編集」や対戦チームへの追加（わざも一緒に追加されます）ができ、左にスワイプすると削除できます。これらの操作は、検索欄の下にある「?」でも確認できます。右上の2つの黄色いボタンは、並べ替え（保存日時、IV%、PvP順位、図鑑番号、CP）と絞り込み（シャドウ、ライト、キラ、マーク未設定、わざあり、わざなし）です。選んだ内容は次回も保持されます。絞り込み中は、検索欄の下に条件と件数が表示され、ワンタップで解除できます。1件目のお気に入りの後にネイティブ広告が1件表示されることがありますが、検索中と絞り込み中は表示しません。</p>
+      <p><strong>共有カード</strong>（1.11.1以降）：共有ボタンをタップすると、システムの共有メニューが開きます。メッセージアプリやSNSに送るか、「画像を保存」で写真に保存できます。初めて保存するときは、写真への追加の許可をiOSが確認します。カードには種類、IV、CP、HP、レベルとApp StoreのQRコードが入り、スクリーンショット、ニックネーム、トレーナーレベルは含まれません。結果が1通りのとき、またはIVの組み合わせを1つ選んでいるときは、順位が最も高いリーグも入ります。複数通り残っているときは範囲を表示します。お気に入りから開いた結果も共有できます。</p>
+      <p>画面下の「お気に入り」では、名前、番号、CPで検索できます。カードには、そのIVのデフォルトのリーグでの最高順位が「GL #1 · 100.0% · ハクリュー」のように表示されます。カードをタップすると「読み込み中…」に続いて結果が開き、保存したときのIVの組み合わせだけを表示します。リトレーンとキラのスイッチ、強化コストには、お気に入りのマークが反映されます。保存するときに、シャドウ、ライト、キラのマークと、スクリーンショットから読み取ったわざも記録します。カードの名前の横にマーク、その下にわざが表示され、マークの記録がない以前のお気に入りには「マーク未設定」と表示されます。カードを長押しすると、「マークとわざを編集」や対戦パーティへの追加（わざも一緒に追加されます）ができ、左にスワイプすると削除できます。これらの操作は、検索欄の下にある「?」でも確認できます。右上の2つの黄色いボタンは、並べ替え（追加日時、IV%、PvP順位、図鑑番号、CP）と絞り込み（シャドウ、ライト、キラ、マーク未設定、わざあり、わざなし）です。選んだ内容は次回も保持されます。絞り込み中は、検索欄の下に条件と件数が表示され、ワンタップで解除できます。1件目のお気に入りの後にネイティブ広告が1件表示されることがありますが、検索中と絞り込み中は表示しません。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/asc-en-results.jpg" width="402" height="874" alt="IVの範囲と次にすることがわかる結果画面">
+          <img src="store/asc-ja-results.jpg" width="402" height="874" alt="IVの範囲と次にすることがわかる結果画面">
           <figcaption>結果画面：IVの範囲、レベル、次にすること。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="store/asc-en-powerup.jpg" width="402" height="874" alt="IVの組み合わせを選び、指定レベルまで強化したときのCP、HP、コストを確認する画面">
+          <img src="store/asc-ja-powerup.jpg" width="402" height="874" alt="IVの組み合わせを選び、指定レベルまで強化したときのCP、HP、コストを確認する画面">
           <figcaption>指定レベルまで強化：CP、HP、必要なほしのすなとアメ。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="store/asc-en-favorites.jpg" width="402" height="874" alt="マークとわざも記録できるお気に入り">
+          <img src="store/asc-ja-favorites.jpg" width="402" height="874" alt="マークとわざも記録できるお気に入り">
           <figcaption>お気に入り：マークとわざを記録し、並べ替えと絞り込みができます。</figcaption>
         </figure>
       </div>
@@ -594,65 +650,65 @@
       </ol>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-pvp-ranks-en.png" width="402" height="874" alt="結果画面のPvP欄：スーパーリーグでの各段階の順位">
+          <img src="manual/manual-pvp-ranks-ja.png" width="402" height="874" alt="結果画面のPvP欄：スーパーリーグでの各段階の順位">
           <figcaption>PvPの欄：リーグごとに1行で表示。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="manual/manual-pvp-detail-en.png" width="402" height="874" alt="IVの組み合わせ1つのPvPの内訳と育成コスト">
+          <img src="manual/manual-pvp-detail-ja.png" width="402" height="874" alt="IVの組み合わせ1つのPvPの内訳と育成コスト">
           <figcaption>IVの組み合わせをタップ：順位、実際のこうげき、育成コスト。</figcaption>
         </figure>
       </div>
       <figure class="manual-shot">
-        <img src="manual/manual-pvp-favorites-en.png" width="402" height="874" alt="PvPの最高順位が表示されたお気に入りのカード">
+        <img src="manual/manual-pvp-favorites-ja.png" width="402" height="874" alt="PvPの最高順位が表示されたお気に入りのカード">
         <figcaption>お気に入り：カードに最高順位を表示。</figcaption>
       </figure>
 
       <h3 id="ja-matchup">6. 対戦</h3>
-      <p>画面下の「対戦」をタップします。上部で「相手検索」「マイチーム」「模擬戦」「分析」の4つを切り替えられます。</p>
-      <p><strong>相手検索</strong>：相手のタイプを1～2つ選ぶか、上の検索欄に名前（英語名や番号でも可）を入力すると、どのタイプで攻めるとよいか（倍率が高いほど有効）と、避けたいタイプが下に表示されます。チームのカードでは、出すべきポケモン（このポケモンで攻める）と避けたいポケモン（避ける）がわかり、相手が苦手なメンバーや、わざの効果がいまひとつのメンバーも示します。判定にはメンバーに設定したわざを使い、わざが未設定の場合はメンバー自身のタイプを使います。相手の弱点を突けるメンバーがいないときも、出せるメンバーを理由（相手のわざに耐性がある、タイプの有利がない、全員が苦手な中では最良）とともに提案し、用意したいわざのタイプも案内します。避けたいメンバーがいないときは「避ける」を表示しません。</p>
-      <p><strong>マイチーム</strong>：リーグごとに3匹のチームを1組保存できます（前回選んだリーグを記憶します）。カードには、それぞれの弱点、耐性、わざのタイプが表示されます。お気に入りの長押し（わざがあれば一緒に追加されます）や、結果画面のPvPの欄からも追加できます。わざが未設定のメンバーはオレンジ色で示され、カードの「わざ　未設定」、編集画面のその行、または相手検索の案内をタップすると、すぐにわざを設定できます。わざは、図鑑に載っているすべてのポケモンでわざリストから選べます。</p>
+      <p>画面下の「対戦」をタップします。上部で「相手検索」「パーティ」「模擬戦」「分析」の4つを切り替えられます。</p>
+      <p><strong>相手検索</strong>：相手のタイプを1～2つ選ぶか、上の検索欄に名前（英語名や番号でも可）を入力すると、どのタイプで攻めるとよいか（倍率が高いほど有効）と、避けたいタイプが下に表示されます。パーティのカードでは、出すべきポケモン（出す）と避けたいポケモン（避ける）がわかり、相手が苦手なメンバーや、わざの効果がいまひとつのメンバーも示します。判定にはメンバーに設定したわざを使い、わざが未設定の場合はメンバー自身のタイプを使います。相手の弱点を突けるメンバーがいないときも、出せるメンバーを理由（相手のわざに耐性がある、タイプの有利がない、この中では最善）とともに提案し、用意したいわざのタイプも案内します。避けたいメンバーがいないときは「避ける」を表示しません。</p>
+      <p><strong>パーティ</strong>：リーグごとに3匹のパーティを1組保存できます（前回選んだリーグを記憶します）。カードには、それぞれの弱点、耐性、わざのタイプが表示されます。お気に入りの長押し（わざがあれば一緒に追加されます）や、結果画面のPvPの欄からも追加できます。わざが未設定のメンバーはオレンジ色で示され、カードの「わざ　未設定」、編集画面のその行、または相手検索の案内をタップすると、すぐにわざを設定できます。わざは、図鑑に載っているすべてのポケモンでわざリストから選べます。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-opponent-en.png" width="402" height="874" alt="対戦タブの相手検索：じめんタイプを選択">
-          <figcaption>相手検索：じめんタイプには、みず、くさ、こおりが有効です。チームのカードでは、みずタイプのわざを持つマリルリとラグラージをすすめています。</figcaption>
+          <img src="manual/manual-matchup-opponent-ja.png" width="402" height="874" alt="対戦タブの相手検索：じめんタイプを選択">
+          <figcaption>相手検索：じめんタイプには、みず、くさ、こおりが有効です。パーティのカードでは、みずタイプのわざを持つウッウをすすめています。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-team-en.png" width="402" height="874" alt="対戦タブのマイチーム">
-          <figcaption>マイチーム：それぞれのIV、弱点、耐性、わざのタイプ。「ランキング上位との対戦」には、リーグランキング上位20匹との勝敗が表示されます。</figcaption>
+          <img src="manual/manual-matchup-team-ja.png" width="402" height="874" alt="対戦タブのパーティ">
+          <figcaption>パーティ：それぞれのIV、弱点、耐性、わざのタイプ。「ランキング上位との対戦」には、リーグランキング上位20匹との勝敗が表示されます。</figcaption>
         </figure>
       </div>
-      <p><strong>模擬戦</strong>：上部で「1対1」と「3対3」を切り替えられます。「1対1」では、自分のポケモン（マイチームまたはリーグランキングから）と相手（リーグランキングから。または「相手検索」で名前を検索して「対戦をシミュレーション」をタップ）を1匹ずつ選び、双方が使うシールドの数（0～2）を選ぶと、結果が表示されます。たとえば「自分の辛勝」という結果と短い説明に続いて、0～1000の評価（500が引き分けで、高いほど自分が大きく勝っています）、残りHP、シールドの数の9通りの組み合わせの表が並び、マスをタップすると切り替わります。メンバーに自分のIVを入力しているときは、デフォルトIVでの結果も表示するので、IVで勝敗が変わるかどうかがわかります。「3対3」では、マイチームのそれぞれを、選んだ相手3匹と対戦させて1つの表にまとめ、メンバーごとの勝敗の数と、チームの誰も勝てない相手を表示します。これは1対1を9回行うもので、交代はシミュレーションしません。マスをタップすると「1対1」で詳細を確認できます。</p>
-      <p>シミュレーションするには、先にメンバーのわざ（ノーマルアタック1つと、スペシャルアタック1つ以上）を選んでください。わざのタイプだけを選んだメンバーには、わざを選ぶよう案内します。「マイチーム」でメンバーを編集するときに、IV、レベル、シャドウを設定できます。未入力の場合はデフォルトIVを使います。メンバーのカードの「ランキング上位との対戦」には、リーグランキング上位20匹に対する、シールド0、1、2枚のときの勝敗が表示されます。シミュレーションはすべて端末上で計算し、ネットワークは不要です。双方ともアプリが自動でわざを出すため、実際の対戦とは異なることがあります。参考としてご利用ください。初めて「模擬戦」を開くと3ステップの案内が表示され、横の「?」でいつでも説明を確認できます。</p>
+      <p><strong>模擬戦</strong>：上部で「1対1」と「3対3」を切り替えられます。「1対1」では、自分のポケモン（パーティまたはリーグランキングから）と相手（リーグランキングから。または「相手検索」で名前を検索して「対戦をシミュレーション」をタップ）を1匹ずつ選び、双方が使うシールドの数（0～2）を選ぶと、結果が表示されます。たとえば「自分の辛勝」という結果と短い説明に続いて、0～1000の対戦スコア（500が引き分けで、高いほど自分が大きく勝っています）、残りHP、シールドの数の9通りの組み合わせの表が並び、マスをタップすると切り替わります。メンバーに自分のIVを入力しているときは、デフォルトIVでの結果も表示するので、IVで勝敗が変わるかどうかがわかります。「3対3」では、パーティのそれぞれを、選んだ相手3匹と対戦させて1つの表にまとめ、メンバーごとの勝敗の数と、パーティの誰も勝てない相手を表示します。これは1対1を9回行うもので、交代はシミュレーションしません。マスをタップすると「1対1」で詳細を確認できます。</p>
+      <p>シミュレーションするには、先にメンバーのわざ（ノーマルアタック1つと、スペシャルアタック1つ以上）を選んでください。わざのタイプだけを選んだメンバーには、わざを選ぶよう案内します。「パーティ」でメンバーを編集するときに、IV、レベル、シャドウを設定できます。未入力の場合はデフォルトIVを使います。メンバーのカードの「ランキング上位との対戦」には、リーグランキング上位20匹に対する、シールド0、1、2枚のときの勝敗が表示されます。シミュレーションはすべて端末上で計算し、通信は不要です。双方ともアプリが自動でわざを出すため、実際の対戦とは異なることがあります。参考としてご利用ください。初めて「模擬戦」を開くと3ステップの案内が表示され、横の「?」でいつでも説明を確認できます。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-simulate-en.png" width="402" height="874" alt="対戦タブの模擬戦：1対1の結果">
-          <figcaption>1対1：勝敗と短い説明の下に、評価、残りHP、シールドの数の9通りの表が並びます。</figcaption>
+          <img src="manual/manual-matchup-simulate-ja.png" width="402" height="874" alt="対戦タブの模擬戦：1対1の結果">
+          <figcaption>1対1：勝敗と短い説明の下に、対戦スコア、残りHP、シールドの数の9通りの表が並びます。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-simulate-team-en.png" width="402" height="874" alt="対戦タブの模擬戦：3対3のチーム対照表">
+          <img src="manual/manual-matchup-simulate-team-ja.png" width="402" height="874" alt="対戦タブの模擬戦：3対3のパーティ対照表">
           <figcaption>3対3：自分の3匹と相手の3匹の9通りの結果。下にメンバーごとの勝敗の数が表示されます。</figcaption>
         </figure>
       </div>
-      <p><strong>分析</strong>：まず上部でルールを選びます。スーパーリーグ、ハイパーリーグ、マスターリーグ、リトルカップのほか、開催中または7日以内に始まる限定カップ（ホリデーカップなど）も表示されます。「分析するチーム」は、「マイチーム」に保存したそのリーグの3匹です。中央の「スマート分析」をタップすると、3匹それぞれをそのルールのランキング上位20匹と対戦させ（双方シールド1枚）、結果を4つのカードにまとめます。「おすすめの先発」、各メンバーの勝敗と担当する相手、「弱点」（誰も勝てない相手、その相手が苦手なタイプ、チームに足りないわざのタイプ）、「調整の方向」（補いたいわざのタイプ、先に入れ替えを検討したいメンバー）です。限定カップでは、参加できるポケモンのタイプも表示します。</p>
-      <p>同じチームと同じルールでは結果が変わらないため、分析が終わるとボタンは「完了」になります。「チームを変更」でメンバーを調整するか、ルールを変えると、もう一度分析できます。分析でも、先にメンバーのわざを選んでおく必要があります。分析はすべて端末上で計算し、文章はアプリがシミュレーションの結果をもとにまとめています。実際の対戦とは異なることがあるため、参考としてご利用ください。限定カップのルールとランキングはこのサイトからダウンロードし、オフラインのときはアプリ内蔵のデータを使います。</p>
+      <p><strong>分析</strong>：まず上部でルールを選びます。スーパーリーグ、ハイパーリーグ、マスターリーグ、リトルカップのほか、開催中または7日以内に始まる限定カップ（ホリデーカップなど）も表示されます。「分析するパーティ」は、「パーティ」に保存したそのリーグの3匹です。中央の「スマート分析」をタップすると、3匹それぞれをそのルールのランキング上位20匹と対戦させ（双方シールド1枚）、結果を4つのカードにまとめます。「おすすめの先発」、各メンバーの勝敗と担当する相手、「弱点」（誰も勝てない相手、その相手が苦手なタイプ、パーティに足りないわざのタイプ）、「改善のヒント」（補いたいわざのタイプ、先に入れ替えを検討したいメンバー）です。限定カップでは、参加できるポケモンのタイプも表示します。</p>
+      <p>同じパーティと同じルールでは結果が変わらないため、分析が終わるとボタンは「完了」になります。「パーティを変更」でメンバーを調整するか、ルールを変えると、もう一度分析できます。分析でも、先にメンバーのわざを選んでおく必要があります。分析はすべて端末上で計算し、文章はアプリがシミュレーションの結果をもとにまとめています。実際の対戦とは異なることがあるため、参考としてご利用ください。限定カップのルールとランキングはこのサイトからダウンロードし、オフラインのときはアプリ内蔵のデータを使います。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-matchup-analysis-en.png" width="402" height="874" alt="対戦タブの分析：分析が終わった画面">
-          <figcaption>分析：上にルールと分析するチームがあり、終わるとボタンが「完了」になります。その下に、おすすめの先発、メンバー、弱点、調整の方向が並びます。</figcaption>
+          <img src="manual/manual-matchup-analysis-ja.png" width="402" height="874" alt="対戦タブの分析：分析が終わった画面">
+          <figcaption>分析：上にルールと分析するパーティがあり、終わるとボタンが「完了」になります。その下に、おすすめの先発、メンバー、弱点、改善のヒントが並びます。</figcaption>
         </figure>
       </div>
 
       <h3 id="ja-settings">7. ホームと設定</h3>
-      <p>画面下のいちばん左にある「ホーム」をタップします。いちばん上がトレーナーレベルで、タップすると変更できます。「機能」には3つのショートカットがあります。「マイチーム」は対戦タブのチーム、「リーグランキング」はポケモンタブのランキングを開きます。「手動入力」では、スクリーンショットを使わずに、名前、CP、HP、ほしのすなを入力して計算できます。トレーナーレベルが未設定の場合は、先に一度確認します。「機能」の下にはネイティブ広告が1件表示されることがあります。いちばん下の「このAppについて」には、アプリのバージョン、プライバシーポリシー、サポートサイトがあります。</p>
-      <p><strong>広告を削除</strong>は、ホームの「機能」の下にあります。価格をタップして購入が完了すると、すべての広告がすぐに消え、この欄は「広告を削除済み」に変わります。機種変更や再インストールの後に広告が再び表示されたときは、購入したときのApple Accountで「購入を復元」をタップしてください。</p>
+      <p>画面下のいちばん左にある「ホーム」をタップします。いちばん上がトレーナーレベルで、タップすると変更できます。「機能」には3つのショートカットがあります。「パーティ」は対戦タブのパーティ、「リーグランキング」はポケモンタブのランキングを開きます。「手動入力」では、スクリーンショットを使わずに、名前、CP、HP、ほしのすなを入力して計算できます。トレーナーレベルが未設定の場合は、先に一度確認します。「機能」の下にはネイティブ広告が1件表示されることがあります。いちばん下の「このアプリについて」には、アプリのバージョン、プライバシーポリシー、サポートサイトがあります。1.11.1以降は、App Storeのレビュー画面を開く「Poke IVを評価」と、ダウンロード用のリンクを友だちに送れる「Poke IVを共有」もあります。</p>
+      <p><strong>広告を削除</strong>は、ホームの「機能」の下にあります。価格をタップして購入が完了すると、すべての広告がすぐに消え、この欄は「広告は削除済みです」に変わります。機種変更や再インストールの後に広告が再び表示されたときは、購入したときのApple Accountで「購入を復元」をタップしてください。</p>
       <p>ホーム右上の歯車をタップすると<strong>設定</strong>が開き、左上の戻るボタンでホームに戻ります。レベル上限は、順位の計算で最大何レベルまで育てるかを決めます。40はアメXLを使わない、50はアメXLを使う、51は最高の相棒でさらに1レベル上がる場合です。IVの下限は、存在しない組み合わせを除くための設定です。たとえばレイド、タマゴ、リサーチで手に入るポケモンのIVは10以上です。デフォルトのリーグは、結果画面とお気に入りで最初に表示するリーグを決めます。これらの設定は結果画面とお気に入りの両方に反映され、デフォルトのリーグはリーグランキングで最初に表示するリーグにもなります。「データソース」では、リーグランキングの出典（PvPoke.com）とMIT Licenseの全文を確認できます。ニックネームの形式は6種類（種類、3つのIV、IV%、レベル、わざのタイプ、PvP順位の組み合わせ）で、上に2つの例が表示されます。ゲームのニックネームは12文字まで、かつ長さが24以下です（かな・漢字・丸数字は3、英数字は1と数えます）。長すぎる場合は、まず種類名を短くします。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="manual/manual-home-en.png" width="402" height="874" alt="ホーム">
-          <figcaption>ホーム：トレーナーレベル、機能のショートカット、広告を削除、このAppについて。</figcaption>
+          <img src="manual/manual-home-ja.png" width="402" height="874" alt="ホーム">
+          <figcaption>ホーム：トレーナーレベル、機能のショートカット、広告を削除、このアプリについて。</figcaption>
         </figure>
         <figure class="manual-shot">
-          <img src="manual/manual-settings-en.png" width="402" height="874" alt="設定">
+          <img src="manual/manual-settings-ja.png" width="402" height="874" alt="設定">
           <figcaption>設定：レベル上限、IVの下限、デフォルトのリーグ、ニックネームの形式。</figcaption>
         </figure>
       </div>
@@ -663,6 +719,11 @@
         <li>IV画面で左にスワイプすると、履歴を1件ずつ削除できます。右上のゴミ箱は、確認してからすべての履歴を削除します。<strong>お気に入りは削除されません</strong>。履歴を削除すると、その写真は再び一覧に表示されます。</li>
         <li>IV画面を開いたときに、90日を過ぎた履歴を削除します。お気に入りには影響しません。</li>
       </ul>
+
+      <p class="store-cta">
+        <a class="store-btn" id="store-ja-bottom" href="https://apps.apple.com/jp/app/id6819351001">App Storeでダウンロード</a>
+        <span class="store-note">無料でダウンロードできます。iOS／iPadOS 18以降が必要です。広告が表示されますが、1回の購入で永久に削除できます。</span>
+      </p>
     </section>
 
     <footer>

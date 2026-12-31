@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>隱私權政策 — Poke IV</title>
+  <meta name="apple-itunes-app" content="app-id=6819351001">
   <style>
     :root {
       --accent: #FFCB05;
@@ -76,7 +77,11 @@
       <h2>IV 計算在您的裝置上進行</h2>
       <p>IV 與等級的推算在您的 iPhone 或 iPad 上完成，不會將您的截圖或計算輸出上傳到開發者的伺服器以進行 IV 演算。按下 PvP 的「複製」只會把改名字串寫入剪貼簿；App 不讀取剪貼簿。</p>
       <h2>截圖與暫存記憶體</h2>
-      <p>您選擇的精靈摘要截圖僅用於當次上傳與辨識流程，處理期間保留在裝置記憶體中；離開該流程或關閉相關畫面後即釋放，本 App 不會將照片存入相簿或長期儲存空間。</p>
+      <p>您選擇的精靈摘要截圖僅用於當次上傳與辨識流程，處理期間保留在裝置記憶體中；離開該流程或關閉相關畫面後即釋放，本 App 不會將這些截圖存入相簿或長期儲存空間。</p>
+      <h2>分享圖卡與相簿寫入權限</h2>
+      <p>結果頁的分享鈕（1.11.1 起）會在您的裝置上產生一張圖卡，內容是種類、暗影標記、IV、CP、HP、等級、聯盟名次與 App Store 的 QR code，不含您的截圖、寶可夢暱稱與訓練師等級。圖卡不會上傳到開發者的伺服器；要傳到哪裡由您在系統分享選單選擇，之後依該 App 或服務的政策處理。只有在您選「儲存影像」時，iOS 才會詢問是否允許加入相簿，這項權限只用來存入圖卡。</p>
+      <h2>評分請求</h2>
+      <p>App 可能在您多次算出結果後，用 Apple 的系統視窗請您評分（1.11.1 起）。判斷時機用的次數與日期只存在您的裝置。評分與評論由 Apple 處理。</p>
       <h2>歷史紀錄</h2>
       <p>本機歷史僅保存辨識與計算結果（例如種類、CP、HP、IV 組合等），<strong>不保存</strong>摘要截圖影像。對戰分頁（1.9.0 前稱「相剋」）的對戰隊伍只保存種類、招式選擇，以及您填寫的 IV、等級與暗影標記，同樣只留在您的裝置。對戰模擬與「智慧分析」（1.10.0 起）全部在裝置上計算，不會把隊伍、模擬或分析內容傳送到任何伺服器，也不使用任何線上 AI 服務。</p>
       <h2>圖鑑資料（Firebase Storage）</h2>
@@ -90,14 +95,18 @@
       <p>「去除廣告」由 Apple 處理付款。App 不需要帳號，開發者不會收到您的姓名、付款方式或 Apple 帳號；App 只向 Apple 查詢這項購買是否有效，並把結果記在您的裝置上。購買紀錄不會上傳到開發者的伺服器。</p>
       <h2>我們不出售個人資料</h2>
       <p>我們不會出售您的個人資料。</p>
-      <p><em>最後更新：2026-12-28。政策隨 App 功能調整時可能更新，請以本頁最新內容為準。</em></p>
+      <p><em>最後更新：2026-12-31。政策隨 App 功能調整時可能更新，請以本頁最新內容為準。</em></p>
     </section>
     <section id="en" lang="en" hidden>
       <p>This policy describes how Poke IV (“the app”) handles information. By using the app, you acknowledge the practices below.</p>
       <h2>IV calculation on your device</h2>
       <p>IV and level inference runs on your iPhone or iPad. Your screenshots and calculation results are not uploaded to the developer’s servers for IV computation. Tapping Copy in the PvP section only writes the nickname to the clipboard; the app does not read the clipboard.</p>
       <h2>Screenshots and memory</h2>
-      <p>Summary screenshots you select are used only for the current upload and recognition flow, held in device memory during processing, and released when you leave that flow or dismiss the related screens. The app does not save photos to your photo library or long-term storage.</p>
+      <p>Summary screenshots you select are used only for the current upload and recognition flow, held in device memory during processing, and released when you leave that flow or dismiss the related screens. The app does not save these screenshots to your photo library or long-term storage.</p>
+      <h2>Share cards and permission to add photos</h2>
+      <p>The share button on the results screen (from 1.11.1) creates an image card on your device with the species, Shadow tag, IVs, CP, HP, level, league rank, and an App Store QR code. It does not include your screenshot, the Pokémon’s nickname, or your trainer level. The card is not uploaded to the developer’s servers; you choose where to send it in the system share sheet, and that app or service then handles it under its own policy. iOS asks for permission to add to your photo library only when you choose Save Image, and the permission is used only to save the card.</p>
+      <h2>Rating requests</h2>
+      <p>After several successful results, the app may ask you for a rating with Apple’s system prompt (from 1.11.1). The counts and dates used to decide when to ask stay on your device. Apple handles ratings and reviews.</p>
       <h2>History</h2>
       <p>On-device history stores recognition and calculation results only (e.g., species, CP, HP, IV sets). It does <strong>not</strong> store summary screenshot images. Battle teams in the Battle tab (called Matchups before 1.9.0) store only the species, move choices, and the IVs, level, and Shadow status you enter, and also stay on your device. Battle simulations and Smart Analysis (from 1.10.0) run entirely on your device; your team, simulations, and analysis are not sent to any server, and no online AI service is used.</p>
       <h2>Species data (Firebase Storage)</h2>
@@ -111,28 +120,32 @@
       <p>Apple processes the payment for Remove Ads. The app has no accounts, and the developer does not receive your name, payment method, or Apple Account. The app only asks Apple whether the purchase is valid and keeps the answer on your device. Purchase records are not uploaded to the developer’s servers.</p>
       <h2>We do not sell personal data</h2>
       <p>We do not sell your personal information.</p>
-      <p><em>Last updated: 2026-12-28. This policy may change as app features evolve; refer to this page for the current version.</em></p>
+      <p><em>Last updated: 2026-12-31. This policy may change as app features evolve; refer to this page for the current version.</em></p>
     </section>
     <section id="ja" lang="ja" hidden>
-      <p>このポリシーでは、Poke IV（以下「本アプリ」）がお客様の情報をどのように取り扱うかを説明します。本アプリを使用することで、以下の内容を理解したものとみなします。</p>
+      <p>このポリシーでは、Poke IV（以下「本アプリ」）がお客様の情報をどのように取り扱うかを説明します。本アプリのご利用をもって、以下の内容をご理解いただいたものとします。</p>
       <h2>IVの計算はお使いの端末で行います</h2>
       <p>IVとレベルの推定は、お使いのiPhoneまたはiPadで行います。IVの計算のために、スクリーンショットや計算結果を開発者のサーバーへアップロードすることはありません。PvPの「コピー」をタップすると、ニックネームをクリップボードに書き込むだけで、本アプリがクリップボードを読み取ることはありません。</p>
       <h2>スクリーンショットとメモリ</h2>
-      <p>選択した概要画面のスクリーンショットは、その回の選択と読み取りにだけ使用し、処理中は端末のメモリに保持します。その操作を終えるか、関連する画面を閉じると解放されます。本アプリが写真を写真ライブラリや長期的な保存領域に保存することはありません。</p>
+      <p>選択した詳細画面のスクリーンショットは、その回の選択と読み取りにだけ使用し、処理中は端末のメモリに保持します。その操作を終えるか、関連する画面を閉じると解放されます。本アプリがこれらのスクリーンショットを写真ライブラリや長期的な保存領域に保存することはありません。</p>
+      <h2>共有カードと写真への追加の許可</h2>
+      <p>結果画面の共有ボタン（1.11.1以降）は、お使いの端末上で1枚のカード画像を作成します。内容は、種類、シャドウのマーク、IV、CP、HP、レベル、リーグの順位、App StoreのQRコードです。スクリーンショット、ポケモンのニックネーム、トレーナーレベルは含まれません。カードを開発者のサーバーへアップロードすることはありません。送り先はお客様がシステムの共有メニューで選び、その後の取り扱いは、選んだアプリやサービスのポリシーに従います。iOSが写真への追加の許可を確認するのは「画像を保存」を選んだときだけで、この許可はカードの保存にだけ使用します。</p>
+      <h2>評価のお願い</h2>
+      <p>計算に何度か成功した後、Appleのシステム画面で評価をお願いすることがあります（1.11.1以降）。表示のタイミングを決めるための回数と日付は、お使いの端末にのみ保存されます。評価とレビューはAppleが処理します。</p>
       <h2>履歴</h2>
-      <p>端末内の履歴には、読み取りと計算の結果（種類、CP、HP、IVの組み合わせなど）だけを保存し、概要画面のスクリーンショットの画像は<strong>保存しません</strong>。「対戦」タブのチームには、種類、選んだわざ、入力したIV、レベル、シャドウの設定だけを保存し、これらも端末内にのみ残ります。対戦のシミュレーションと「スマート分析」はすべて端末上で計算します。チーム、シミュレーション、分析の内容をサーバーへ送信することはなく、オンラインのAIサービスも使用しません。</p>
+      <p>端末内の履歴には、読み取りと計算の結果（種類、CP、HP、IVの組み合わせなど）だけを保存し、詳細画面のスクリーンショットの画像は<strong>保存しません</strong>。「対戦」タブのパーティには、種類、選んだわざ、入力したIV、レベル、シャドウの設定だけを保存し、これらも端末内にのみ残ります。対戦のシミュレーションと「スマート分析」はすべて端末上で計算します。パーティ、シミュレーション、分析の内容をサーバーへ送信することはなく、オンラインのAIサービスも使用しません。</p>
       <h2>図鑑のデータ（Firebase Storage）</h2>
-      <p>種類の名前や種族値などの<strong>数値のJSON</strong>を、計算のためにFirebase Storage（バケット：<code>goiv-app.firebasestorage.app</code>）からダウンロードします。このデータにキャラクターの画像や公式イラストは含まれません。本アプリが外部の画像ライブラリから画像を読み込むこともありません。リーグランキングの数値のJSON（順位、スコア、おすすめのわざ。データ提供：PvPoke.com、MIT License）も同じバケットからダウンロードし、同じく画像は含まれません。限定カップのルールとランキングは1つの数値のJSONで、このサイト（GitHub Pages、<code>frank-apps.github.io</code>）からダウンロードします。このリクエストにチームや個人データは含まれませんが、GitHubが自社のポリシーに基づいて接続元のIPアドレスを記録することがあります。</p>
+      <p>種類の名前や種族値などの<strong>数値のJSON</strong>を、計算のためにFirebase Storage（バケット：<code>goiv-app.firebasestorage.app</code>）からダウンロードします。このデータにキャラクターの画像や公式イラストは含まれません。本アプリが外部の画像ライブラリから画像を読み込むこともありません。リーグランキングの数値のJSON（順位、スコア、おすすめのわざ。データ提供：PvPoke.com、MIT License）も同じバケットからダウンロードし、同じく画像は含まれません。限定カップのルールとランキングは1つの数値のJSONで、このサイト（GitHub Pages、<code>frank-apps.github.io</code>）からダウンロードします。このリクエストにパーティや個人データは含まれませんが、GitHubが自社のポリシーに基づいて接続元のIPアドレスを記録することがあります。</p>
       <h2>クラッシュレポート（Firebase Crashlytics）</h2>
       <p>Firebase Crashlyticsは、安定性の問題を修正するために、<strong>捕捉されなかったクラッシュ</strong>とデバッグ情報だけを収集します。スクリーンショットをアップロードすることはなく、CP、HP、種類をカスタムログに書き込むこともありません。</p>
       <h2>広告（Google AdMob）</h2>
-      <p>次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のチームカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの「図鑑」と「リーグランキング」の一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。本アプリは、AppleのApp Tracking Transparencyを通じてトラッキングの許可を確認します。許可しない場合、広告のリクエストは<strong>パーソナライズされていない</strong>方法で処理されます。</p>
+      <p>次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のパーティカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの「図鑑」と「リーグランキング」の一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。本アプリは、AppleのApp Tracking Transparencyを通じてトラッキングの許可を確認します。許可しない場合、広告のリクエストは<strong>パーソナライズされていない</strong>方法で処理されます。</p>
       <p>「広告を削除」を購入すると、本アプリは広告の表示もリクエストも行わなくなり、起動時にAdMobを開始したり、トラッキングの許可を確認したりすることもありません。購入が後から返金された場合は、広告が再び表示されます。</p>
       <h2>App内課金</h2>
       <p>「広告を削除」の支払いはAppleが処理します。本アプリにアカウントは不要で、開発者がお客様の氏名、支払い方法、Apple Accountを受け取ることはありません。本アプリは、この購入が有効かどうかをAppleに確認し、その結果を端末に記録するだけです。購入履歴を開発者のサーバーへアップロードすることはありません。</p>
       <h2>個人データを販売しません</h2>
       <p>お客様の個人データを販売することはありません。</p>
-      <p><em>最終更新日：2026-12-28。アプリの機能の変更に伴い、このポリシーを更新することがあります。最新の内容はこのページでご確認ください。</em></p>
+      <p><em>最終更新日：2026-12-31。アプリの機能の変更に伴い、このポリシーを更新することがあります。最新の内容はこのページでご確認ください。</em></p>
     </section>
     <footer>
       <p id="footer-zh">Poke IV — 隱私權政策</p>
