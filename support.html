@@ -76,6 +76,7 @@
       <span style="margin-left: auto;"></span>
       <button type="button" class="lang-btn active" data-lang="zh" aria-pressed="true">繁中</button>
       <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
     </nav>
   </header>
   <main>
@@ -131,27 +132,62 @@
         <p><a href="mailto:mikru168@gmail.com">mikru168@gmail.com</a></p>
       </div>
     </section>
+    <section id="ja" lang="ja" hidden>
+      <p>Poke IVのよくある質問と使い方をまとめました。解決しない場合は、下のサポート窓口までメールでお問い合わせください。</p>
+      <h2>詳細画面のスクリーンショットからIVを計算する</h2>
+      <ol>
+        <li>Pokémon GOで、ポケモンの<strong>詳細画面</strong>（CP、HP、ほしのすななどが表示される画面）を開きます。</li>
+        <li>端末のスクリーンショット機能で、その画面を保存します。</li>
+        <li>アプリでその画像を選び、読み取りが終わったら、IVとレベルの結果を確認します。</li>
+        <li>考えられるIVが複数あるときは、画面の案内に沿って、ゲーム内の実際の数値と見比べてください。</li>
+      </ol>
+      <h2>「一致するIVの組み合わせがありません」と表示される</h2>
+      <p>多くの場合、CPがポケモンや吹き出しで隠れているなど、数字が隠れているか読み間違えています。説明の画面では、最も疑わしい数字と、正しいと思われる値を示します。「修正して再計算」をタップし、直してからもう一度計算してください。「最高の相棒」を相棒にしている、メガシンカ中である、名前やフォルムが違う、という可能性もあります。操作方法は<a href="index.html#ja-iv">使い方ガイドの「IV」</a>をご覧ください。</p>
+      <h2>メガシンカ中のスクリーンショット</h2>
+      <p>メガシンカ中はCPが変わり、詳細画面に強化のほしのすなも表示されないため、IVを計算できません。元の姿に戻ってから、もう一度スクリーンショットを撮ってください。メガシンカ後のCPとHPを知りたいときは、元の姿のスクリーンショットで計算すると、結果画面に「メガシンカ」の欄が表示されます。操作方法は<a href="index.html#ja-results">使い方ガイドの「結果」</a>をご覧ください。</p>
+      <h2>履歴とお気に入り</h2>
+      <p>計算結果は、端末内のお気に入りに追加できます。履歴に残るのは読み取りと計算のデータだけで、選んだスクリーンショットの画像は保存しません。アプリを削除すると、端末内のデータも消去されます。</p>
+      <h2>PvPと進化の参考情報</h2>
+      <p>結果画面には、リトルカップ、スーパーリーグ、ハイパーリーグ、マスターリーグでの順位が、進化のすべての段階で表示されます。IVの組み合わせを1つタップすると、最適レベル、育成コスト、ニックネームを確認できます。レベル上限、IVの下限、デフォルトのリーグ、ニックネームの形式は「設定」（ホーム右上の歯車）で変更できます。操作方法は<a href="index.html#ja-pvp">使い方ガイドの「PvP」</a>をご覧ください。</p>
+      <h2>広告の削除と購入の復元</h2>
+      <p>ホームの「広告を削除」から1回購入すると、アプリ内のすべての広告が永久に削除されます。機種変更や再インストールの後に広告が再び表示されたときは、購入したときのApple AccountでApp Storeにサインインし、ホームで「購入を復元」をタップしてください。二重に請求されることはありません。「現在は購入できません」と表示されるときは、ネットワーク接続を確認してから、もう一度ホームを開いてください。返金はAppleが対応します。<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> から申請してください。返金後は広告が再び表示されます。</p>
+      <h2>図鑑のデータを読み込めない</h2>
+      <p>ポケモンの数値データは、ネットワークからダウンロードします。端末がインターネットに接続されていることを確認し、しばらくしてからもう一度お試しください。長時間失敗する場合は、サービスが一時的に利用できない可能性があります。</p>
+      <h2>お問い合わせ</h2>
+      <div class="contact-box">
+        <p><a href="mailto:mikru168@gmail.com">mikru168@gmail.com</a></p>
+      </div>
+    </section>
     <footer>
       <p id="footer-zh">Poke IV — 支援</p>
       <p id="footer-en" hidden>Poke IV — Support</p>
+      <p id="footer-ja" lang="ja" hidden>Poke IV — サポート</p>
     </footer>
   </main>
   <script>
     (function () {
       var navLabels = {
         zh: { home: '介紹', privacy: '隱私權', support: '支援', title: '支援' },
-        en: { home: 'About', privacy: 'Privacy', support: 'Support', title: 'Support' }
+        en: { home: 'About', privacy: 'Privacy', support: 'Support', title: 'Support' },
+        ja: { home: '紹介', privacy: 'プライバシー', support: 'サポート', title: 'サポート' }
       };
       function setLang(lang) {
-        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
+        document.documentElement.lang = { zh: 'zh-Hant', en: 'en', ja: 'ja' }[lang];
         document.getElementById('zh').hidden = lang !== 'zh';
         document.getElementById('en').hidden = lang !== 'en';
+        document.getElementById('ja').hidden = lang !== 'ja';
         document.getElementById('footer-zh').hidden = lang !== 'zh';
         document.getElementById('footer-en').hidden = lang !== 'en';
+        document.getElementById('footer-ja').hidden = lang !== 'ja';
         document.getElementById('page-title').textContent = navLabels[lang].title;
         document.getElementById('nav-home').textContent = navLabels[lang].home;
         document.getElementById('nav-privacy').textContent = navLabels[lang].privacy;
         document.getElementById('nav-support').textContent = navLabels[lang].support;
+        // Keep the chosen language when moving between pages.
+        ['home', 'privacy', 'support'].forEach(function (name) {
+          var link = document.getElementById('nav-' + name);
+          link.href = link.getAttribute('href').split('#')[0] + '#' + lang;
+        });
         document.querySelectorAll('.lang-btn').forEach(function (btn) {
           var on = btn.getAttribute('data-lang') === lang;
           btn.classList.toggle('active', on);
@@ -161,7 +197,16 @@
       document.querySelectorAll('.lang-btn').forEach(function (btn) {
         btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang')); });
       });
-      if (location.hash === '#en') setLang('en');
+      // "#en" / "#ja" open that language; "#ja-iv" also scrolls to the section, which was hidden at load.
+      // The app links here without a hash, so a Japanese browser starts in Japanese.
+      var match = location.hash.match(/^#(zh|en|ja)(-|$)/);
+      if (match) {
+        setLang(match[1]);
+        var target = match[2] && document.getElementById(location.hash.slice(1));
+        if (target) target.scrollIntoView();
+      } else if (/^ja\b/i.test(navigator.language || '')) {
+        setLang('ja');
+      }
     })();
   </script>
 </body>

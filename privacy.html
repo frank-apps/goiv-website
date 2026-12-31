@@ -68,6 +68,7 @@
       <span style="margin-left: auto;"></span>
       <button type="button" class="lang-btn active" data-lang="zh" aria-pressed="true">繁中</button>
       <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
     </nav>
   </header>
   <main>
@@ -121,27 +122,61 @@
       <p>We do not sell your personal information.</p>
       <p><em>Last updated: 2026-12-31. This policy may change as app features evolve; refer to this page for the current version.</em></p>
     </section>
+    <section id="ja" lang="ja" hidden>
+      <p>このポリシーでは、Poke IV（以下「本アプリ」）がお客様の情報をどのように取り扱うかを説明します。本アプリのご利用をもって、以下の内容をご理解いただいたものとします。</p>
+      <h2>IVの計算はお使いの端末で行います</h2>
+      <p>IVとレベルの推定は、お使いのiPhoneまたはiPadで行います。IVの計算のために、スクリーンショットや計算結果を開発者のサーバーへアップロードすることはありません。PvPの「コピー」をタップすると、ニックネームをクリップボードに書き込むだけで、本アプリがクリップボードを読み取ることはありません。</p>
+      <h2>スクリーンショットとメモリ</h2>
+      <p>選択した詳細画面のスクリーンショットは、その回の選択と読み取りにだけ使用し、処理中は端末のメモリに保持します。その操作を終えるか、関連する画面を閉じると解放されます。本アプリがこれらのスクリーンショットを写真ライブラリや長期的な保存領域に保存することはありません。</p>
+      <h2>共有カードと写真への追加の許可</h2>
+      <p>結果画面の共有ボタン（1.11.1以降）は、お使いの端末上で1枚のカード画像を作成します。内容は、種類、シャドウのマーク、IV、CP、HP、レベル、リーグの順位、App StoreのQRコードです。スクリーンショット、ポケモンのニックネーム、トレーナーレベルは含まれません。カードを開発者のサーバーへアップロードすることはありません。送り先はお客様がシステムの共有メニューで選び、その後の取り扱いは、選んだアプリやサービスのポリシーに従います。iOSが写真への追加の許可を確認するのは「画像を保存」を選んだときだけで、この許可はカードの保存にだけ使用します。</p>
+      <h2>評価のお願い</h2>
+      <p>計算に何度か成功した後、Appleのシステム画面で評価をお願いすることがあります（1.11.1以降）。表示のタイミングを決めるための回数と日付は、お使いの端末にのみ保存されます。評価とレビューはAppleが処理します。</p>
+      <h2>履歴</h2>
+      <p>端末内の履歴には、読み取りと計算の結果（種類、CP、HP、IVの組み合わせなど）だけを保存し、詳細画面のスクリーンショットの画像は<strong>保存しません</strong>。「対戦」タブのパーティには、種類、選んだわざ、入力したIV、レベル、シャドウの設定だけを保存し、これらも端末内にのみ残ります。対戦のシミュレーションと「スマート分析」はすべて端末上で計算します。パーティ、シミュレーション、分析の内容をサーバーへ送信することはなく、オンラインのAIサービスも使用しません。</p>
+      <h2>図鑑のデータ（Firebase Storage）</h2>
+      <p>種類の名前や種族値などの<strong>数値のJSON</strong>を、計算のためにFirebase Storage（バケット：<code>goiv-app.firebasestorage.app</code>）からダウンロードします。このデータにキャラクターの画像や公式イラストは含まれません。本アプリが外部の画像ライブラリから画像を読み込むこともありません。リーグランキングの数値のJSON（順位、スコア、おすすめのわざ。データ提供：PvPoke.com、MIT License）も同じバケットからダウンロードし、同じく画像は含まれません。限定カップのルールとランキングは1つの数値のJSONで、このサイト（GitHub Pages、<code>frank-apps.github.io</code>）からダウンロードします。このリクエストにパーティや個人データは含まれませんが、GitHubが自社のポリシーに基づいて接続元のIPアドレスを記録することがあります。</p>
+      <h2>クラッシュレポート（Firebase Crashlytics）</h2>
+      <p>Firebase Crashlyticsは、安定性の問題を修正するために、<strong>捕捉されなかったクラッシュ</strong>とデバッグ情報だけを収集します。スクリーンショットをアップロードすることはなく、CP、HP、種類をカスタムログに書き込むこともありません。</p>
+      <h2>広告（Google AdMob）</h2>
+      <p>次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のパーティカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの「図鑑」と「リーグランキング」の一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。本アプリは、AppleのApp Tracking Transparencyを通じてトラッキングの許可を確認します。許可しない場合、広告のリクエストは<strong>パーソナライズされていない</strong>方法で処理されます。</p>
+      <p>「広告を削除」を購入すると、本アプリは広告の表示もリクエストも行わなくなり、起動時にAdMobを開始したり、トラッキングの許可を確認したりすることもありません。購入が後から返金された場合は、広告が再び表示されます。</p>
+      <h2>App内課金</h2>
+      <p>「広告を削除」の支払いはAppleが処理します。本アプリにアカウントは不要で、開発者がお客様の氏名、支払い方法、Apple Accountを受け取ることはありません。本アプリは、この購入が有効かどうかをAppleに確認し、その結果を端末に記録するだけです。購入履歴を開発者のサーバーへアップロードすることはありません。</p>
+      <h2>個人データを販売しません</h2>
+      <p>お客様の個人データを販売することはありません。</p>
+      <p><em>最終更新日：2026-12-31。アプリの機能の変更に伴い、このポリシーを更新することがあります。最新の内容はこのページでご確認ください。</em></p>
+    </section>
     <footer>
       <p id="footer-zh">Poke IV — 隱私權政策</p>
       <p id="footer-en" hidden>Poke IV — Privacy Policy</p>
+      <p id="footer-ja" lang="ja" hidden>Poke IV — プライバシーポリシー</p>
     </footer>
   </main>
   <script>
     (function () {
       var navLabels = {
         zh: { home: '介紹', privacy: '隱私權', support: '支援', title: '隱私權政策' },
-        en: { home: 'About', privacy: 'Privacy', support: 'Support', title: 'Privacy Policy' }
+        en: { home: 'About', privacy: 'Privacy', support: 'Support', title: 'Privacy Policy' },
+        ja: { home: '紹介', privacy: 'プライバシー', support: 'サポート', title: 'プライバシーポリシー' }
       };
       function setLang(lang) {
-        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
+        document.documentElement.lang = { zh: 'zh-Hant', en: 'en', ja: 'ja' }[lang];
         document.getElementById('zh').hidden = lang !== 'zh';
         document.getElementById('en').hidden = lang !== 'en';
+        document.getElementById('ja').hidden = lang !== 'ja';
         document.getElementById('footer-zh').hidden = lang !== 'zh';
         document.getElementById('footer-en').hidden = lang !== 'en';
+        document.getElementById('footer-ja').hidden = lang !== 'ja';
         document.getElementById('page-title').textContent = navLabels[lang].title;
         document.getElementById('nav-home').textContent = navLabels[lang].home;
         document.getElementById('nav-privacy').textContent = navLabels[lang].privacy;
         document.getElementById('nav-support').textContent = navLabels[lang].support;
+        // Keep the chosen language when moving between pages.
+        ['home', 'privacy', 'support'].forEach(function (name) {
+          var link = document.getElementById('nav-' + name);
+          link.href = link.getAttribute('href').split('#')[0] + '#' + lang;
+        });
         document.querySelectorAll('.lang-btn').forEach(function (btn) {
           var on = btn.getAttribute('data-lang') === lang;
           btn.classList.toggle('active', on);
@@ -151,7 +186,16 @@
       document.querySelectorAll('.lang-btn').forEach(function (btn) {
         btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang')); });
       });
-      if (location.hash === '#en') setLang('en');
+      // "#en" / "#ja" open that language; "#ja-iv" also scrolls to the section, which was hidden at load.
+      // The app links here without a hash, so a Japanese browser starts in Japanese.
+      var match = location.hash.match(/^#(zh|en|ja)(-|$)/);
+      if (match) {
+        setLang(match[1]);
+        var target = match[2] && document.getElementById(location.hash.slice(1));
+        if (target) target.scrollIntoView();
+      } else if (/^ja\b/i.test(navigator.language || '')) {
+        setLang('ja');
+      }
     })();
   </script>
 </body>
