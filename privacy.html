@@ -83,19 +83,19 @@
       <h2>評分請求</h2>
       <p>App 可能在您多次算出結果後，用 Apple 的系統視窗請您評分（1.11.1 起）。判斷時機用的次數與日期只存在您的裝置。評分與評論由 Apple 處理。</p>
       <h2>歷史紀錄</h2>
-      <p>本機歷史僅保存辨識與計算結果（例如種類、CP、HP、IV 組合等），<strong>不保存</strong>摘要截圖影像。對戰分頁（1.9.0 前稱「相剋」）的對戰隊伍只保存種類、招式選擇，以及您填寫的 IV、等級與暗影標記，同樣只留在您的裝置。對戰模擬與「智慧分析」（1.10.0 起）全部在裝置上計算，不會把隊伍、模擬或分析內容傳送到任何伺服器，也不使用任何線上 AI 服務。</p>
+      <p>本機歷史僅保存辨識與計算結果（例如種類、CP、HP、IV 組合等），<strong>不保存</strong>摘要截圖影像。對戰分頁（1.9.0 前稱「相剋」）的對戰隊伍只保存種類、招式選擇，以及您填寫的 IV、等級與暗影標記，同樣只留在您的裝置。對戰模擬與「智慧分析」（1.10.0 起）全部在裝置上計算，不會把隊伍、模擬或分析內容傳送到任何伺服器，也不使用任何線上 AI 服務。團體戰推薦（1.12.0 起）同樣全部在裝置上計算；最近選過的頭目只保存在您的裝置。</p>
       <h2>圖鑑資料（Firebase Storage）</h2>
       <p>物種名稱與三圍等<strong>數值 JSON</strong>會從 Firebase Storage（bucket：<code>goiv-app.firebasestorage.app</code>）下載以支援計算。該資料不含角色圖或官方立繪，本 App 也不從外部圖庫載入圖片。聯盟排名的數值 JSON（名次、分數、推薦招式，資料來源 PvPoke.com，MIT License）也從同一個 bucket 下載，同樣不含圖片。限定盃賽的規則與排行（1.10.0 起）是一個數值 JSON，從本網站（GitHub Pages，<code>frank-apps.github.io</code>）下載；這個請求不帶您的隊伍或任何個人資料，GitHub 可能依其政策記錄連線的 IP 位址。</p>
       <h2>當機報告（Firebase Crashlytics）</h2>
       <p>Firebase Crashlytics 只收集<strong>未捕捉的當機</strong>與除錯資訊，協助修復穩定性問題。不會上傳螢幕截圖，也不會將 CP、HP、種類寫進自訂紀錄。</p>
       <h2>廣告（Google AdMob）</h2>
-      <p>IV 頁在「幫精靈評價」下方可能顯示原生廣告，結果頁底部可能顯示橫幅廣告，對戰分頁的屬性格、第一張隊伍卡或模擬結果下方可能顯示一張原生廣告，精靈分頁的「圖鑑」與「聯盟排名」列表上方附近各可能顯示一張原生廣告（搜尋時不顯示），收藏分頁在第一張收藏後可能顯示一張原生廣告（搜尋或篩選時不顯示），主頁在「功能」下方可能顯示一張原生廣告。設定、圖鑑詳細頁，以及從收藏打開的頁面沒有廣告。App 會先透過 Apple 的 App Tracking Transparency 詢問追蹤許可；若您拒絕，廣告請求將以<strong>非個人化</strong>方式處理。</p>
+      <p>IV 頁在「幫精靈評價」下方可能顯示原生廣告，結果頁底部可能顯示橫幅廣告，對戰分頁的屬性格、第一張隊伍卡或模擬結果下方可能顯示一張原生廣告，精靈分頁的「圖鑑」與「聯盟排名」列表上方附近各可能顯示一張原生廣告（搜尋時不顯示），收藏分頁在第一張收藏後可能顯示一張原生廣告（搜尋或篩選時不顯示），主頁在「功能」下方可能顯示一張原生廣告，團體戰頁在推薦名單後可能顯示一張原生廣告（1.12.0 起，搜尋時不顯示）。設定、圖鑑詳細頁，以及從收藏打開的頁面沒有廣告。App 會先透過 Apple 的 App Tracking Transparency 詢問追蹤許可；若您拒絕，廣告請求將以<strong>非個人化</strong>方式處理。</p>
       <p>購買「去除廣告」後，App 不再顯示或請求廣告，啟動時也不會啟動 AdMob 或詢問追蹤許可。若購買後來退款，廣告會恢復。</p>
       <h2>App 內購買</h2>
       <p>「去除廣告」由 Apple 處理付款。App 不需要帳號，開發者不會收到您的姓名、付款方式或 Apple 帳號；App 只向 Apple 查詢這項購買是否有效，並把結果記在您的裝置上。購買紀錄不會上傳到開發者的伺服器。</p>
       <h2>我們不出售個人資料</h2>
       <p>我們不會出售您的個人資料。</p>
-      <p><em>最後更新：2026-12-31。政策隨 App 功能調整時可能更新，請以本頁最新內容為準。</em></p>
+      <p><em>最後更新：2027-01-03。政策隨 App 功能調整時可能更新，請以本頁最新內容為準。</em></p>
     </section>
     <section id="en" lang="en" hidden>
       <p>This policy describes how Poke IV (“the app”) handles information. By using the app, you acknowledge the practices below.</p>
@@ -108,19 +108,19 @@
       <h2>Rating requests</h2>
       <p>After several successful results, the app may ask you for a rating with Apple’s system prompt (from 1.11.1). The counts and dates used to decide when to ask stay on your device. Apple handles ratings and reviews.</p>
       <h2>History</h2>
-      <p>On-device history stores recognition and calculation results only (e.g., species, CP, HP, IV sets). It does <strong>not</strong> store summary screenshot images. Battle teams in the Battle tab (called Matchups before 1.9.0) store only the species, move choices, and the IVs, level, and Shadow status you enter, and also stay on your device. Battle simulations and Smart Analysis (from 1.10.0) run entirely on your device; your team, simulations, and analysis are not sent to any server, and no online AI service is used.</p>
+      <p>On-device history stores recognition and calculation results only (e.g., species, CP, HP, IV sets). It does <strong>not</strong> store summary screenshot images. Battle teams in the Battle tab (called Matchups before 1.9.0) store only the species, move choices, and the IVs, level, and Shadow status you enter, and also stay on your device. Battle simulations and Smart Analysis (from 1.10.0) run entirely on your device; your team, simulations, and analysis are not sent to any server, and no online AI service is used. Raid recommendations (from 1.12.0) are also calculated entirely on your device, and the bosses you picked recently are stored only there.</p>
       <h2>Species data (Firebase Storage)</h2>
       <p>Numeric JSON (names, base stats, etc.) is downloaded from Firebase Storage (bucket: <code>goiv-app.firebasestorage.app</code>) to power calculations. This data contains no character art or official artwork, and the app does not load images from an external image library. League ranking data (ranks, scores, and recommended moves; source PvPoke.com, MIT License) is downloaded as numeric JSON from the same bucket and also contains no images. The rules and rankings of limited cups (from 1.10.0) are one numeric JSON file downloaded from this website (GitHub Pages, <code>frank-apps.github.io</code>); the request carries neither your team nor any personal data, and GitHub may log the connecting IP address under its own policies.</p>
       <h2>Crash reports (Firebase Crashlytics)</h2>
       <p>Firebase Crashlytics collects only <strong>uncaught crashes</strong> and debugging information to improve stability. Screenshots are not uploaded, and CP, HP, or species are not sent as custom log fields.</p>
       <h2>Advertising (Google AdMob)</h2>
-      <p>The IV tab may show a native ad under Appraise, the results screen may show a banner at the bottom, the Battle tab may show one native ad under the type grid, the first team card, or the simulation result, and the Dex and League Rankings lists may each show one native ad near the top (not while searching), the Saved tab may show one native ad after the first entry (not while searching or filtering), and Home may show one native ad under Tools. Settings, the Dex detail page, and the pages opened from Saved do not show ads. The app asks for tracking permission via Apple’s App Tracking Transparency; if you decline, ad requests are handled in a <strong>non-personalized</strong> manner.</p>
+      <p>The IV tab may show a native ad under Appraise, the results screen may show a banner at the bottom, the Battle tab may show one native ad under the type grid, the first team card, or the simulation result, and the Dex and League Rankings lists may each show one native ad near the top (not while searching), the Saved tab may show one native ad after the first entry (not while searching or filtering), and Home may show one native ad under Tools. From 1.12.0, the Raids page may show one native ad after the recommendations (not while searching). Settings, the Dex detail page, and the pages opened from Saved do not show ads. The app asks for tracking permission via Apple’s App Tracking Transparency; if you decline, ad requests are handled in a <strong>non-personalized</strong> manner.</p>
       <p>After you buy Remove Ads, the app no longer shows or requests ads, and it does not start AdMob or ask for tracking permission at launch. If the purchase is later refunded, ads return.</p>
       <h2>In-app purchase</h2>
       <p>Apple processes the payment for Remove Ads. The app has no accounts, and the developer does not receive your name, payment method, or Apple Account. The app only asks Apple whether the purchase is valid and keeps the answer on your device. Purchase records are not uploaded to the developer’s servers.</p>
       <h2>We do not sell personal data</h2>
       <p>We do not sell your personal information.</p>
-      <p><em>Last updated: 2026-12-31. This policy may change as app features evolve; refer to this page for the current version.</em></p>
+      <p><em>Last updated: 2027-01-03. This policy may change as app features evolve; refer to this page for the current version.</em></p>
     </section>
     <section id="ja" lang="ja" hidden>
       <p>このポリシーでは、Poke IV（以下「本アプリ」）がお客様の情報をどのように取り扱うかを説明します。本アプリのご利用をもって、以下の内容をご理解いただいたものとします。</p>
@@ -133,19 +133,19 @@
       <h2>評価のお願い</h2>
       <p>計算に何度か成功した後、Appleのシステム画面で評価をお願いすることがあります（1.11.1以降）。表示のタイミングを決めるための回数と日付は、お使いの端末にのみ保存されます。評価とレビューはAppleが処理します。</p>
       <h2>履歴</h2>
-      <p>端末内の履歴には、読み取りと計算の結果（種類、CP、HP、IVの組み合わせなど）だけを保存し、詳細画面のスクリーンショットの画像は<strong>保存しません</strong>。「対戦」タブのパーティには、種類、選んだわざ、入力したIV、レベル、シャドウの設定だけを保存し、これらも端末内にのみ残ります。対戦のシミュレーションと「スマート分析」はすべて端末上で計算します。パーティ、シミュレーション、分析の内容をサーバーへ送信することはなく、オンラインのAIサービスも使用しません。</p>
+      <p>端末内の履歴には、読み取りと計算の結果（種類、CP、HP、IVの組み合わせなど）だけを保存し、詳細画面のスクリーンショットの画像は<strong>保存しません</strong>。「対戦」タブのパーティには、種類、選んだわざ、入力したIV、レベル、シャドウの設定だけを保存し、これらも端末内にのみ残ります。対戦のシミュレーションと「スマート分析」はすべて端末上で計算します。パーティ、シミュレーション、分析の内容をサーバーへ送信することはなく、オンラインのAIサービスも使用しません。レイドバトルのおすすめ（1.12.0以降）もすべて端末上で計算し、最近選んだボスは端末内にのみ保存します。</p>
       <h2>図鑑のデータ（Firebase Storage）</h2>
       <p>種類の名前や種族値などの<strong>数値のJSON</strong>を、計算のためにFirebase Storage（バケット：<code>goiv-app.firebasestorage.app</code>）からダウンロードします。このデータにキャラクターの画像や公式イラストは含まれません。本アプリが外部の画像ライブラリから画像を読み込むこともありません。リーグランキングの数値のJSON（順位、スコア、おすすめのわざ。データ提供：PvPoke.com、MIT License）も同じバケットからダウンロードし、同じく画像は含まれません。限定カップのルールとランキングは1つの数値のJSONで、このサイト（GitHub Pages、<code>frank-apps.github.io</code>）からダウンロードします。このリクエストにパーティや個人データは含まれませんが、GitHubが自社のポリシーに基づいて接続元のIPアドレスを記録することがあります。</p>
       <h2>クラッシュレポート（Firebase Crashlytics）</h2>
       <p>Firebase Crashlyticsは、安定性の問題を修正するために、<strong>捕捉されなかったクラッシュ</strong>とデバッグ情報だけを収集します。スクリーンショットをアップロードすることはなく、CP、HP、種類をカスタムログに書き込むこともありません。</p>
       <h2>広告（Google AdMob）</h2>
-      <p>次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のパーティカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの「図鑑」と「リーグランキング」の一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。本アプリは、AppleのApp Tracking Transparencyを通じてトラッキングの許可を確認します。許可しない場合、広告のリクエストは<strong>パーソナライズされていない</strong>方法で処理されます。</p>
+      <p>次の場所に広告が表示されることがあります。IV画面の「ポケモンを評価する」の下（ネイティブ広告）、結果画面の下部（バナー広告）、「対戦」タブのタイプ一覧、最初のパーティカード、またはシミュレーション結果の下（ネイティブ広告1件）、「ポケモン」タブの「図鑑」と「リーグランキング」の一覧の上のほう（ネイティブ広告各1件。検索中は表示しません）、「お気に入り」タブの1件目の後（ネイティブ広告1件。検索中と絞り込み中は表示しません）、ホームの「機能」の下（ネイティブ広告1件）、レイドバトル画面のおすすめリストの後（1.12.0以降、ネイティブ広告1件。検索中は表示しません）。設定、図鑑の詳細、お気に入りから開いた画面には広告はありません。本アプリは、AppleのApp Tracking Transparencyを通じてトラッキングの許可を確認します。許可しない場合、広告のリクエストは<strong>パーソナライズされていない</strong>方法で処理されます。</p>
       <p>「広告を削除」を購入すると、本アプリは広告の表示もリクエストも行わなくなり、起動時にAdMobを開始したり、トラッキングの許可を確認したりすることもありません。購入が後から返金された場合は、広告が再び表示されます。</p>
       <h2>App内課金</h2>
       <p>「広告を削除」の支払いはAppleが処理します。本アプリにアカウントは不要で、開発者がお客様の氏名、支払い方法、Apple Accountを受け取ることはありません。本アプリは、この購入が有効かどうかをAppleに確認し、その結果を端末に記録するだけです。購入履歴を開発者のサーバーへアップロードすることはありません。</p>
       <h2>個人データを販売しません</h2>
       <p>お客様の個人データを販売することはありません。</p>
-      <p><em>最終更新日：2026-12-31。アプリの機能の変更に伴い、このポリシーを更新することがあります。最新の内容はこのページでご確認ください。</em></p>
+      <p><em>最終更新日：2027-01-03。アプリの機能の変更に伴い、このポリシーを更新することがあります。最新の内容はこのページでご確認ください。</em></p>
     </section>
     <footer>
       <p id="footer-zh">Poke IV — 隱私權政策</p>
